@@ -1,0 +1,517 @@
+BYD ATTO 3 - COMPLETE SPECIFICATIONS AND INFORMATION (NEPAL MARKET 2025)
+
+============================================================
+GENERAL INFORMATION
+============================================================
+
+Official Name: BYD Atto 3 (also known as BYD Yuan Plus, BYD S2 Plus in other markets)
+Vehicle Type: All-Electric Compact Crossover SUV
+Launch Date in Nepal: October 15, 2022
+Authorized Distributor: Cimex Inc. Pvt. Ltd.
+Platform: BYD e-Platform 3.0
+Design Language: Dragon Face 3.0
+Safety Rating: 5-star Euro NCAP
+
+============================================================
+PRICING (2025 UPDATED)
+============================================================
+
+VARIANT 1: BYD Atto 3 Advanced
+- Price: Rs. 56,90,000 (NPR 56.9 Lakhs)
+- Battery: 49.92 kWh LFP Blade Battery
+- Range: 345 km (WLTP certified)
+- Motor: 100 kW PMSM
+
+VARIANT 2: BYD Atto 3 Superior
+- Price: Rs. 67,80,000 (NPR 67.8 Lakhs)
+- Battery: 60.48 kWh LFP Blade Battery
+- Range: 420 km (WLTP certified)
+- Motor: 100 kW PMSM
+
+SPECIAL EDITION: Cosmos Black
+- Available in both Advanced and Superior variants
+- Features black D-pillar trim and black windows
+- Premium aesthetic upgrade
+
+============================================================
+MOTOR AND PERFORMANCE
+============================================================
+
+Motor Type: 100kW Permanent Magnet Synchronous Motor (PMSM)
+Motor Position: Front-mounted
+Drivetrain: Front-Wheel Drive (FWD)
+
+Power Output: 135 PS (100 kW / 134 HP)
+Maximum Torque: 310 Nm
+Transmission: Single-speed automatic
+
+Acceleration (0-100 km/h): Not officially disclosed
+Top Speed: Electronically limited (estimated 160 km/h)
+
+============================================================
+BATTERY AND CHARGING
+============================================================
+
+Battery Technology: BYD Blade Battery (Lithium Iron Phosphate - LFP)
+Battery Configuration: Blade-shaped cells in modular design
+
+ADVANCED VARIANT:
+- Capacity: 49.92 kWh
+- Range: 345 km (WLTP)
+- Chemistry: LFP (Lithium Iron Phosphate)
+
+SUPERIOR VARIANT:
+- Capacity: 60.48 kWh
+- Range: 420 km (WLTP)
+- Chemistry: LFP (Lithium Iron Phosphate)
+
+CHARGING SPECIFICATIONS:
+- DC Fast Charging: 70-80 kW (CCS2 connector)
+  * 0-80% in approximately 50 minutes
+  * 20-80% in approximately 45 minutes
+- AC Charging: 7 kW / 7.2 kW (Type 2 connector)
+  * 0-100% in 7-7.5 hours (Advanced variant)
+  * 0-100% in approximately 8-9 hours (Superior variant)
+- Emergency Charging: 220V standard outlet (very slow)
+
+Charging Ports: AC and DC charging ports located on vehicle
+
+BLADE BATTERY SAFETY FEATURES:
+- Nail penetration test passed (no fire, no smoke)
+- Temperature during penetration: only 30-60°C
+- Thermal runaway prevention
+- Longer lifespan than traditional Li-ion batteries
+- More stable chemistry (LFP vs NMC)
+- Better safety in crash scenarios
+
+============================================================
+DIMENSIONS AND WEIGHT
+============================================================
+
+Length: 4,455 mm
+Width: 1,875 mm
+Height: 1,615 mm
+Wheelbase: 2,720 mm
+
+Ground Clearance: 175 mm (suitable for Nepal roads)
+
+Kerb Weight: 
+- Advanced variant: 1,680 kg
+- Superior variant: 1,750 kg
+
+Boot Space: 
+- Standard: 440 liters
+- With rear seats folded: 1,340 liters (60/40 split folding)
+
+Seating Capacity: 5 adults
+
+============================================================
+EXTERIOR DESIGN
+============================================================
+
+Design Philosophy: Dragon Face 3.0
+Design Inspiration: Traditional SUV styling with modern EV aesthetics
+
+FRONT:
+- Dragon Crystal LED headlamps with integrated DRLs
+- Slimmer LED design with premium satin garnish
+- Closed grille (EV-specific design)
+- Sloping hood for improved aerodynamics
+- Aggressively styled bumper with muscular air intakes
+- BYD logo prominently displayed
+
+SIDE PROFILE:
+- Traditional lines and creases
+- Black D-pillar trim (Cosmos Black edition)
+- Body-colored or black side mirrors
+- 18-inch alloy wheels (upgraded to Continental tires 235/50 R18)
+- Roof rails
+- Panoramic sunroof with electric slide function
+
+REAR:
+- Full-width LED tail lamp strip
+- Horizontal light strip connecting tail lights
+- Rear spoiler
+- Shark fin antenna
+- Chrome or satin garnish elements
+
+COLOR OPTIONS (2025):
+1. Surf Blue
+2. Ski White
+3. Harbour Grey / Boulder Grey
+4. Cosmos Black (new for 2025)
+5. Parkour Red (limited availability)
+
+============================================================
+INTERIOR DESIGN AND FEATURES
+============================================================
+
+Interior Theme: "Rhythm" - inspired by musical instruments
+Interior Color Scheme: Dark blue and black accents with plush materials
+
+DASHBOARD AND CONTROLS:
+- 15.6-inch adaptive rotating hover Pad (upgraded from 12.8-inch)
+  * Can rotate between portrait and landscape modes
+  * Touchscreen controls for most functions
+  * BYD App Store integration
+  * Web browser functionality
+  * Bluetooth connectivity
+- 5-inch digital instrument cluster (driver display)
+- Uncluttered center console design
+- Multi-function steering wheel with controls for:
+  * Audio
+  * Phone
+  * Adaptive Cruise Control (ACC)
+  * Multi-Function Display
+- Wireless phone charger
+- Electric power-assisted steering
+
+SEATING:
+- 5-seat configuration
+- Vegan leather upholstery (eco-friendly)
+- Driver seat: Power-adjustable (multiple ways)
+- Passenger seat: Power-adjustable
+- Rear seats: 60/40 split-fold
+- Ample legroom and headroom
+- Flat rear floor for middle passenger comfort
+
+COMFORT AND CONVENIENCE:
+- Panoramic sunroof with electric slide and tilt
+- 31-color ambient lighting system (customizable)
+- Automatic climate control (HVAC) - improved system
+- Air purifier with PM2.5 filter
+- Keyless entry
+- Push-button start
+- One-touch open/close tailgate
+- Multiple storage compartments
+- Cup holders front and rear
+- 4x USB charging ports
+- 12V power outlet
+
+AUDIO AND ENTERTAINMENT:
+- 8-speaker premium sound system (8-way speakers)
+- DiLink intelligent system
+- Voice control functionality
+- Bluetooth audio streaming
+- Smartphone integration
+
+SAFETY FEATURES:
+- 7 SRS airbags:
+  * Front airbags (driver and passenger)
+  * Front side airbags
+  * Side curtain airbags (full-length)
+  * Far-side airbag (driver side)
+- ABS (Anti-lock Braking System)
+- TCS (Traction Control System)
+- ESP (Electronic Stability Program)
+- HDC (Hill Descent Control)
+- HAC (Hill Assist Control)
+- EPB (Electronic Parking Brake)
+- Auto Hold function
+- TPMS (Tire Pressure Monitoring System)
+- ISOFIX child seat anchorage points (outer rear seats)
+
+ADVANCED DRIVER ASSISTANCE SYSTEMS (ADAS):
+- Automatic Emergency Braking (AEB)
+- Forward Collision Warning (FCW)
+- Rear Collision Warning (RCW)
+- Lane Departure Warning (LDW)
+- Lane Keeping Assist (LKA)
+- Blind Spot Detection (BSD)
+- Adaptive Cruise Control (ACC) / Intelligent Cruise Control
+- 360-degree surround-view camera system
+- Front and rear parking sensors/radars
+- Rear cross-traffic alert
+
+============================================================
+SUSPENSION AND BRAKES
+============================================================
+
+Front Suspension: MacPherson Strut
+Rear Suspension: Multi-link independent (upgraded for 2025)
+
+Front Brakes: Ventilated disc brakes
+Rear Brakes: Disc brakes
+
+Braking Features:
+- Regenerative braking system (energy recovery)
+- ABS with EBD (Electronic Brake-force Distribution)
+- Brake Assist
+- Electronic Parking Brake (EPB) with Auto Hold
+
+Steering: Electric Power Steering (EPS)
+Turning Radius: Compact and maneuverable for city driving
+
+============================================================
+WHEELS AND TIRES
+============================================================
+
+Wheel Size: 18-inch alloy wheels
+Tire Specification: 235/50 R18 Continental tires (upgraded for 2025)
+Spare Tire: Repair kit included (no physical spare)
+
+============================================================
+WARRANTY AND SERVICE
+============================================================
+
+UPDATED WARRANTY (2025 - Industry-Leading):
+
+Battery Warranty: 10 years or 200,000 km (whichever comes first)
+- Previously: 8 years or 160,000 km
+- Covers: Battery capacity degradation, manufacturing defects
+
+Motor Warranty: 10 years or 200,000 km
+- Previously: 8 years or 150,000 km
+- Covers: Electric motor and drivetrain components
+
+Vehicle Components Warranty: 5 years or 125,000 km
+- Covers: Lights, TPMS module, suspension, ball joints
+- Previously: 4 years or 100,000 km
+
+General Parts Warranty: 7.5 years or 187,500 km
+- Excludes: Consumables, oils, charging cables, refrigerants
+- Previously: 6 years or 150,000 km
+
+Whole Vehicle Warranty: Comprehensive coverage across all components
+
+SERVICE INTERVALS:
+- Recommended service: Every 4 months or 5,000 km (whichever comes first)
+- Note: More frequent than competitors (e.g., MG ZS EV has 6-month intervals)
+
+SERVICE NETWORK:
+- 13+ state-of-the-art service centers across Nepal
+- Authorized technicians trained by BYD
+- Genuine spare parts availability
+- 24/7 roadside assistance
+
+============================================================
+TECHNOLOGY AND CONNECTIVITY
+============================================================
+
+Infotainment System: DiLink 4.0 Intelligent System
+Screen Size: 15.6-inch rotating touchscreen (landscape/portrait)
+
+Features:
+- BYD App Store (download apps directly)
+- Web browser (full internet access)
+- Voice control (natural language processing)
+- Bluetooth connectivity
+- Wi-Fi hotspot capability
+- OTA (Over-The-Air) updates for software
+- Navigation system (GPS)
+- Reversing camera with dynamic guidelines
+- 360-degree camera system
+- Wireless Apple CarPlay support (selected variants)
+- Android Auto support
+
+Digital Key Features:
+- Mobile Phone NFC Key (2025 update)
+- Bluetooth Key (2025 update)
+- Traditional key fob included
+
+============================================================
+SPECIAL FEATURES AND INNOVATIONS
+============================================================
+
+1. BYD e-Platform 3.0:
+- Integrated electric architecture
+- 8-in-1 high-efficiency electric powertrain
+- Wide temperature range heat pump system
+- Improved low-temperature performance
+- Better energy efficiency
+
+2. Blade Battery Technology:
+- Proprietary BYD innovation
+- Safer than traditional lithium-ion
+- Passes nail penetration test without fire
+- Longer lifecycle (3,000+ charge cycles)
+- Space-efficient design
+- Better crash safety due to structural strength
+
+3. DiPilot ADAS Suite:
+- Comprehensive driver assistance
+- Future-ready for autonomous features
+- Regular software updates
+
+4. V2L (Vehicle-to-Load) Capability:
+- Can power external devices using vehicle battery
+- 220V output for emergencies
+- Useful during power outages
+
+5. Regenerative Braking:
+- Multiple levels adjustable
+- Increases range efficiency
+- Reduces brake wear
+
+============================================================
+COMPETITORS IN NEPAL
+============================================================
+
+Direct Competitors:
+1. MG ZS EV (Rs. 55-59 Lakhs)
+2. Hyundai Kona Electric (Rs. 60-70 Lakhs)
+3. Kia Niro EV (Rs. 69.90 Lakhs)
+
+Competitive Advantages of BYD Atto 3:
+- Industry-leading warranty (10 years)
+- Blade Battery safety technology
+- Competitive pricing
+- Feature-rich package
+- Strong after-sales network
+- Proven reliability
+
+Comparative Disadvantages:
+- Shorter service intervals (4 months vs 6 months)
+- Slightly higher price than MG ZS EV
+- Less established brand perception vs Hyundai/Kia
+
+============================================================
+IDEAL USE CASES
+============================================================
+
+Best For:
+✓ Family daily commuting in Kathmandu Valley
+✓ Urban and suburban driving
+✓ Weekend trips (300-400 km range)
+✓ Environmentally conscious buyers
+✓ Tech-savvy users who value connectivity
+✓ Safety-focused families
+
+Considerations:
+⚠ Ground clearance adequate but not extreme off-road
+⚠ Charging infrastructure needed for long trips
+⚠ Best suited for users with home charging access
+⚠ Service intervals more frequent than competitors
+
+============================================================
+ENVIRONMENTAL IMPACT
+============================================================
+
+Zero Tailpipe Emissions: No CO2, NOx, or particulate matter
+Energy Efficiency: Approximately 15-17 kWh/100km
+Eco-Friendly Materials: Vegan leather interior
+Recyclable Battery: Blade batteries designed for recycling
+
+Estimated Running Cost:
+- Electricity cost: Rs. 2-3 per km (assuming Rs. 10/kWh)
+- vs Petrol car: Rs. 10-12 per km (assuming Rs. 160/liter)
+- Annual savings: Rs. 100,000+ for typical user (15,000 km/year)
+
+============================================================
+CHARGING INFRASTRUCTURE IN NEPAL
+============================================================
+
+BYD-Specific Charging Stations:
+- 14+ DC fast chargers (30-60 kW) across Nepal
+- Locations: Kathmandu, Pokhara, Chitwan, Lumbini, Butwal, Nepalgunj, etc.
+- Additional 18+ chargers planned by end of 2025
+
+Other Charging Options:
+- Nepal Electricity Authority (NEA): 62 charging stations on highways
+- Public charging networks: 400+ total chargers nationwide
+- Home charging: 7 kW AC charger installation available
+- Compatible with standard Type 2 (AC) and CCS2 (DC) chargers
+
+Charging Costs:
+- Public DC fast charging: Rs. 25-35 per kWh
+- Home AC charging: Rs. 10-12 per kWh (NEA rates)
+- Full charge cost: Rs. 500-700 (depending on battery size and charger type)
+
+============================================================
+OWNERSHIP EXPERIENCE
+============================================================
+
+Pros:
++ Excellent safety features and ratings
++ Industry-leading 10-year battery warranty
++ Spacious and comfortable interior
++ Modern technology and features
++ Low running costs
++ Strong charging network
++ Proven Blade Battery technology
++ Good ground clearance for Nepal roads
++ Comprehensive ADAS features
++ Panoramic sunroof
++ Rotating touchscreen
+
+Cons:
+- Frequent service intervals (4 months)
+- Higher price than MG ZS EV
+- Limited color options
+- Resale value uncertainty (new EV market)
+- Charging time longer than refueling
+- Range anxiety for long trips without planning
+
+Customer Satisfaction: Generally high
+Popularity: One of the best-selling EVs in Nepal
+Reliability: Strong track record in global markets
+
+============================================================
+FREQUENTLY ASKED QUESTIONS
+============================================================
+
+Q: Is BYD Atto 3 suitable for Nepal's roads?
+A: Yes, with 175mm ground clearance and robust suspension, it handles Nepali roads well, including moderate rough terrain.
+
+Q: How long does it take to charge?
+A: DC fast charge: 45-50 minutes (20-80%). Home AC charge: 7-9 hours (0-100%).
+
+Q: What is the real-world range?
+A: Approximately 300-320 km (Advanced) and 380-400 km (Superior) in mixed driving conditions. WLTP ratings are 345 km and 420 km respectively.
+
+Q: Can I charge at home?
+A: Yes, BYD provides a 7 kW AC charger that can be installed at home. Requires dedicated electrical circuit.
+
+Q: Is the Blade Battery safe?
+A: Yes, it's one of the safest EV batteries available. It passed nail penetration tests without fire or smoke and operates at only 30-60°C during such tests.
+
+Q: What's the difference between Advanced and Superior?
+A: Superior has a larger battery (60.48 kWh vs 49.92 kWh) offering 420 km range vs 345 km. Both have the same motor and features.
+
+Q: How much does it cost to run?
+A: Approximately Rs. 2-3 per kilometer for electricity, vs Rs. 10-12 per km for petrol cars. Annual savings of Rs. 100,000+ typical.
+
+Q: Is there a waiting period?
+A: Varies based on demand. Contact Cimex showrooms for current delivery timelines. Usually 2-4 weeks.
+
+Q: Can I test drive before buying?
+A: Yes, test drives available at all BYD showrooms across Nepal. Book in advance recommended.
+
+Q: What happens if the battery degrades?
+A: Covered under 10-year/200,000 km warranty. BYD will repair or replace if degradation exceeds acceptable levels.
+
+============================================================
+CONTACT INFORMATION
+============================================================
+
+Authorized Distributor: Cimex Inc. Pvt. Ltd.
+
+Head Office:
+- Location: Kathmandu, Nepal
+- Website: www.cimex.com.np
+- Phone: Available on website
+
+Main Showrooms:
+1. BYD Showroom, Narayanchaur, Naxal, Kathmandu (flagship)
+2. BYD Showroom, Pokhara
+3. Additional showrooms in major cities
+
+Service Centers: 13+ locations across Nepal
+Charging Network: 14+ DC fast chargers nationwide
+
+For Latest Updates:
+- Visit: www.cimex.com.np
+- Follow BYD Nepal on social media
+- Contact nearest showroom for current offers
+
+============================================================
+CONCLUSION
+============================================================
+
+The BYD Atto 3 represents a compelling option in Nepal's electric SUV segment, combining safety, technology, practicality, and value. With its industry-leading 10-year warranty, proven Blade Battery technology, and comprehensive feature set, it offers peace of mind for families transitioning to electric mobility. The competitive pricing, strong charging network, and robust after-sales support make it an excellent choice for environmentally conscious buyers seeking a reliable and feature-rich electric SUV.
+
+Last Updated: November 2025
+Document Version: 2.0
+Source: Official BYD Nepal, Cimex Inc., and authorized automotive publications
+
+============================================================

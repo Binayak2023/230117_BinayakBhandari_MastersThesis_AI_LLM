@@ -1,0 +1,601 @@
+EV CHARGING STATIONS IN NEPAL - COMPREHENSIVE GUIDE (2025)
+
+============================================================
+OVERVIEW
+============================================================
+
+Total Charging Stations in Nepal: 400+ (and growing)
+BYD-Specific Stations: 14+ DC fast chargers
+NEA Stations: 62 fast charging stations on highways
+Other Manufacturers: 100+ (MG, Hyundai, Tata, CG, etc.)
+Public Charging Networks: Multiple providers
+
+Nepal's EV charging infrastructure has grown significantly, with government, private entities, and EV manufacturers all contributing to an expanding network of charging points across the country.
+
+============================================================
+BYD CHARGING NETWORK
+============================================================
+
+OPERATOR: Cimex Inc. (Official BYD Distributor)
+NUMBER OF STATIONS: 14+ DC Fast Chargers (operational)
+PLANNED EXPANSION: 18+ additional chargers by end of 2025
+
+CHARGER SPECIFICATIONS:
+- Type: DC Fast Chargers
+- Power Output: 
+  * 10 stations: 30 kW output
+  * 1 station (Mulkot): 60 kW output
+- Connector Type: CCS2 (Combined Charging System)
+- Compatible with: All BYD vehicles and most EVs with CCS2
+
+CHARGING TIME (BYD Atto 3):
+- 30 kW charger: 20-80% in ~70 minutes
+- 60 kW charger: 20-80% in ~40 minutes
+
+---
+
+BYD CHARGING STATION LOCATIONS:
+
+KATHMANDU VALLEY:
+1. BYD Showroom, Narayanchaur, Naxal
+   - Address: Narayanchaur, Naxal, Kathmandu
+   - Charger: DC Fast (30 kW)
+   - Facilities: Showroom, customer lounge, restrooms
+   - Contact: Available at showroom
+
+2. BYD Park, Thirbam Road, Naxal
+   - Address: Thirbam Road, Naxal, Kathmandu
+   - Charger: DC Fast (30 kW)
+   - Facilities: Green park space, fountain, Buddha statue
+   - Contact: Cimex customer service
+
+3. Spark Autocare, Guheshwori
+   - Address: Guheshwori, Kathmandu
+   - Charger: DC Fast (30 kW)
+   - Facilities: Full service center, parking, waiting area
+   - Services: Vehicle repair and charging combined
+   - Contact: Service center direct
+
+4. Baghdole Service Center
+   - Address: Baghdole, Kathmandu Valley
+   - Charger: DC Fast (30 kW)
+   - Facilities: Service center amenities
+
+POKHARA:
+5. Nepal Electricity Authority, Pokhara Regional Office
+   - Address: Pokhara Regional Office, Pokhara
+   - Operator: Cimex Inc. at NEA location
+   - Charger: DC Fast (30 kW)
+   - Facilities: Free Wi-Fi, CCTV, customer service
+   - Contact: NEA Pokhara / Cimex
+
+PARBAT:
+6. Kushma Parbat Charging Station
+   - Address: Khareha Om Park, Kusma, Parbat
+   - Operator: Cimex Inc.
+   - Charger: DC Fast (30 kW)
+   - Facilities: Public park (suspension bridge, zip line, boating, playground)
+   - Scenic location for charging break
+
+BANDIPUR (DUMRE):
+7. Kuber Oil Store (KOS)
+   - Address: Bahunbhanjyan Road, Bandipur
+   - Operator: Cimex Inc.
+   - Charger: DC Fast (30 kW)
+   - Facilities: Fuel station amenities
+
+CHITWAN:
+8. Chitwan Charging Station
+   - Location: Chitwan district
+   - Charger: DC Fast (30 kW)
+
+BUTWAL/LUMBINI:
+9. Butwal Charging Station
+   - Location: Butwal area
+   - Charger: DC Fast (30 kW)
+
+10. Lumbini Charging Station
+    - Location: Lumbini
+    - Charger: DC Fast (30 kW)
+
+NEPALGUNJ:
+11. Namaste Village Resort
+    - Address: Ratna Rajmarg (H12), Nepalgunj
+    - Operator: Cimex Inc.
+    - Charger: DC Fast (30 kW)
+    - Facilities: Resort accommodation, dining, swimming pool, spa, gym, garden
+    - Ideal for overnight charging during long trips
+
+DANG:
+12. Hotel Western Palace
+    - Address: Tulsipur, Dang
+    - Operator: Cimex Inc.
+    - Charger: DC Fast (30 kW)
+    - Facilities: Hotel amenities
+
+MULKOT:
+13. Mulkot Charging Station
+    - Address: Mulkot (highway location)
+    - Charger: DC Fast (60 kW) - HIGHEST CAPACITY
+    - Fastest BYD charging in Nepal
+    - Strategic highway location
+
+OTHER LOCATIONS:
+14. Additional stations in: Hetauda, Bardibas, Itahari
+
+PLANNED EXPANSION (2025-2026):
+- Dhangadhi
+- Surkhet
+- Nepalgunj (additional)
+- Lamahi
+- Mugling
+- Birgunj
+- Dhulikhel
+- Dharan
+- Biratnagar
+
+============================================================
+NEPAL ELECTRICITY AUTHORITY (NEA) NETWORK
+============================================================
+
+OPERATOR: Nepal Electricity Authority (Government)
+NUMBER OF STATIONS: 62 fast charging stations
+LOCATION STRATEGY: Major highways across all 7 provinces
+FUNDING: NEA investment + ADB concessional loan + Norwegian govt technical assistance
+
+PROJECT: Electric Vehicle Charging Infrastructure Development Project
+
+CHARGER SPECIFICATIONS:
+- Type: DC Fast Chargers
+- Power Output: Varies (typically 30-60 kW)
+- Connector Types: CCS2 / CHAdeMO / GB/T (multiple standards)
+- Compatible: Most EVs with standard connectors
+
+MOBILE APP: NEA Charging App
+- Check station locations
+- Real-time availability status
+- Payment processing
+- Charging history
+- Important for checking operational status (some stations may be down due to natural disasters)
+
+MAJOR HIGHWAY COVERAGE:
+✓ East-West Highway (Mahendra Highway)
+✓ Prithvi Highway (Kathmandu-Pokhara)
+✓ Tribhuvan Highway
+✓ Arniko Highway
+✓ Ratna Rajmarg
+✓ Other major routes
+
+STRATEGIC LOCATIONS:
+- Rest stops
+- Government offices
+- Highway junctions
+- Major towns/cities
+- Tourist destinations
+
+PRICING:
+- Subsidized rates
+- Typically Rs. 15-25 per kWh
+- May vary by location
+- Payment via app or on-site
+
+COVERAGE BY PROVINCE:
+✓ Province 1 (Koshi)
+✓ Madhesh Province
+✓ Bagmati Province
+✓ Gandaki Province
+✓ Lumbini Province
+✓ Karnali Province
+✓ Sudurpashchim Province
+
+All 7 provinces covered with strategic placement ensuring long-distance travel feasibility.
+
+============================================================
+OTHER MANUFACTURER NETWORKS
+============================================================
+
+MG MOTOR:
+- Stations: 17+ charging points
+- Locations: Kathmandu, Chitwan, Pokhara, Biratnagar, Butwal, Dhalkebar, Bardibas, Chumlingtar, Birtamod, Nepalgunj
+- Charger Type: DC Fast (30-60 kW)
+- Open Access: Available for MG vehicles primarily
+
+HYUNDAI:
+- Stations: Multiple locations
+- Coverage: Major cities and highways
+- Charger Type: DC Fast
+- Expansion Plans: 50 stations within a year (as per company forecast)
+
+TATA MOTORS (via Sipradi Trading):
+- Stations: 8+ DC Fast Chargers (strategic locations)
+- Additional planned: Various locations including Lahan, Butwal, Narayanghat, Lamahi, Waling, Attariya
+- Home Charging: Free device and installation for Nexon EV buyers
+- Charger Type: DC Fast, CCS2 compatible
+
+KIA:
+- Stations: Multiple locations in major cities
+- Expanding network across the country
+- Charger Type: DC Fast
+
+CG (NETA):
+- Stations: 16 charging stations
+- Support for Neta V and other CG EVs
+- Coverage: Major cities
+
+TESLA:
+- No official presence in Nepal yet
+- Independent imports use public charging
+- Supercharger network not available
+
+============================================================
+PUBLIC CHARGING NETWORKS
+============================================================
+
+ELECTRIVA:
+- Private charging service provider
+- Multiple locations
+- App-based booking and payment
+- Open to all EV brands
+
+CHARGING STATION AGGREGATORS:
+- chargingstationsnepal.com - 400+ stations listed
+- Mobile apps with station locators
+- Real-time availability
+- User reviews and ratings
+
+HOTEL/RESORT CHARGING:
+Many hotels offer charging:
+- Usually slower AC charging (7 kW)
+- Complimentary for guests
+- Available along major tourist routes
+
+SHOPPING MALL CHARGING:
+- Some malls in Kathmandu have charging
+- Usually AC slow charging
+- Free or nominal fee
+
+RESTAURANT/CAFE CHARGING:
+- Limited but growing
+- Highway restaurants adding chargers
+- Good for top-up while dining
+
+WORKPLACE CHARGING:
+- Some offices installing chargers
+- Corporate support for EV adoption
+- Usually AC charging (7 kW)
+
+============================================================
+CHARGING STANDARDS IN NEPAL
+============================================================
+
+DC FAST CHARGING:
+1. CCS2 (Combined Charging System 2)
+   - Most common in Nepal
+   - Used by: BYD, MG, Hyundai, Kia, Tata
+   - Power: 30-150 kW
+   - Charging Time: 30-60 minutes (20-80%)
+
+2. CHAdeMO
+   - Japanese standard
+   - Less common in Nepal
+   - Used by: Some Nissan vehicles
+   - Power: 50 kW typically
+
+3. GB/T
+   - Chinese standard
+   - Some compatibility with CCS
+   - Growing presence
+
+AC CHARGING:
+1. Type 2 (Mennekes)
+   - Standard for AC charging
+   - Used by all EVs in Nepal
+   - Power: 3.3 kW - 22 kW
+   - Charging Time: 6-12 hours (home charging)
+
+2. Type 1
+   - Older standard
+   - Rare in Nepal
+   - Some older imports
+
+UNIVERSAL COMPATIBILITY:
+Most new EVs sold in Nepal support:
+- CCS2 for DC fast charging
+- Type 2 for AC charging
+This ensures broad charging network access.
+
+============================================================
+CHARGING COSTS
+============================================================
+
+DC FAST CHARGING (Public):
+- NEA Stations: Rs. 15-25 per kWh
+- BYD Stations: Rs. 25-30 per kWh (estimated)
+- Other Networks: Rs. 25-35 per kWh
+- Hotel/Resort: Often free for guests or Rs. 30-40 per kWh
+
+EXAMPLE COSTS:
+BYD Atto 3 (49.92 kWh battery):
+- 20-80% charge: ~30 kWh needed
+- Cost: Rs. 450-900 (DC fast charging)
+
+BYD Seal (82.56 kWh battery):
+- 20-80% charge: ~50 kWh needed
+- Cost: Rs. 750-1,500 (DC fast charging)
+
+HOME CHARGING (AC):
+- NEA Residential Rate: Rs. 10-12 per kWh
+- Industrial Rate: Rs. 8-10 per kWh
+- Time-of-Use: May vary (check NEA)
+
+EXAMPLE HOME CHARGING COSTS:
+BYD Dolphin (44.9 kWh battery):
+- Full charge (0-100%): ~45 kWh
+- Cost: Rs. 450-540 (home charging)
+- Much cheaper than public fast charging!
+
+BYD Atto 3 Advanced:
+- Full charge: ~50 kWh
+- Cost: Rs. 500-600
+
+BYD Seal Premium:
+- Full charge: ~83 kWh
+- Cost: Rs. 830-996
+
+COMPARISON TO PETROL:
+Petrol (50 km range):
+- Fuel needed: ~3.5 liters
+- Cost: Rs. 560 (@ Rs. 160/liter)
+
+BYD Atto 3 (50 km):
+- Energy: ~8 kWh
+- Public charging: Rs. 200-280
+- Home charging: Rs. 80-96
+Savings: 50-85% vs petrol!
+
+============================================================
+HOME CHARGING SETUP
+============================================================
+
+WHY HOME CHARGING?
+✓ Convenience (charge overnight)
+✓ Cheaper (Rs. 10-12 per kWh vs Rs. 25-35 public)
+✓ Always ready (full charge every morning)
+✓ No waiting at public stations
+✓ Best for daily use
+
+INSTALLATION PROCESS:
+
+1. ASSESS ELECTRICAL CAPACITY:
+   - Check main breaker capacity
+   - Ensure 230V single-phase available
+   - May need electrical upgrade
+
+2. CHOOSE CHARGER:
+   - 3.3 kW (slow, 15-18 hours full charge)
+   - 7 kW (standard, 7-9 hours full charge) ✓ RECOMMENDED
+   - 11 kW (fast, 5-6 hours, if supported)
+   - 22 kW (fastest home, 3-4 hours, rare in residential)
+
+3. INSTALLATION:
+   - BYD provides/recommends charger
+   - Licensed electrician required
+   - Dedicated circuit breaker
+   - Proper grounding essential
+   - Wall-mounted near parking spot
+
+4. COST:
+   - Charger Unit: Rs. 50,000-150,000
+   - Installation: Rs. 20,000-50,000
+   - Total: Rs. 70,000-200,000
+   - Some dealers offer installation package
+
+5. PERMITS:
+   - May need NEA approval for higher capacity
+   - Building society permission
+   - Follows electrical code
+
+RECOMMENDED: 7 kW Type 2 charger
+- Charges BYD Atto 3 in 7-8 hours
+- Suitable for overnight charging
+- Most cost-effective
+
+============================================================
+CHARGING TIPS AND BEST PRACTICES
+============================================================
+
+BATTERY LONGEVITY:
+✓ Keep charge between 20-80% for daily use
+✓ Full charge (100%) only when needed for long trips
+✓ Avoid frequent deep discharge (below 10%)
+✓ Use AC charging (home) when possible
+✓ DC fast charging occasionally is fine, but not daily
+✓ Park in shade during hot weather
+✓ Precondition battery in cold weather
+
+CHARGING EFFICIENCY:
+✓ Charge overnight when electricity demand lower
+✓ Use home charging for daily needs (cheaper)
+✓ Plan DC fast charging for long trips only
+✓ Charge to 80% on fast chargers (faster than 80-100%)
+✓ Combine charging with meal breaks on highways
+
+SAFETY:
+✓ Use only authorized chargers and cables
+✓ Check connector for damage before plugging
+✓ Don't force connector if doesn't fit smoothly
+✓ Ensure charging port is dry
+✓ Don't unplug while charging (stop first)
+✓ Keep charging area ventilated
+✓ Don't leave vehicle unattended at public chargers unnecessarily
+
+COST OPTIMIZATION:
+✓ Home charging cheapest (Rs. 10-12/kWh)
+✓ Charge during off-peak if time-of-use rates available
+✓ Plan routes with free charging (hotels, some malls)
+✓ Use membership/loyalty programs if available
+✓ Group charging apps may offer deals
+
+TRIP PLANNING:
+✓ Check route for charging stations (use apps)
+✓ Plan charging stops every 200-250 km
+✓ Have backup charging options identified
+✓ Check station status before trip (NEA app)
+✓ Carry charging cable (Type 2)
+✓ Save emergency contact numbers
+
+============================================================
+CHARGING APPS AND RESOURCES
+============================================================
+
+USEFUL APPS/WEBSITES:
+1. NEA Charging App
+   - Official NEA station network
+   - Real-time availability
+   - Payment integration
+   - Essential for highway travel
+
+2. chargingstationsnepal.com
+   - Comprehensive station listing (400+)
+   - Search by location
+   - Filter by brand/type
+   - User reviews
+
+3. BYD Owner App (if available)
+   - Locate BYD charging stations
+   - Service center locations
+   - Charging history
+   - Vehicle diagnostics
+
+4. Google Maps
+   - Many charging stations listed
+   - User reviews and photos
+   - Navigation integration
+
+5. Manufacturer Apps
+   - MG, Hyundai, Kia have own apps
+   - Station locators
+   - Charging status
+
+ONLINE RESOURCES:
+- Cimex website (www.cimex.com.np)
+- NEA official website
+- EV Nepal communities (Facebook groups)
+- Reddit r/Nepal EV discussions
+
+============================================================
+FUTURE DEVELOPMENTS
+============================================================
+
+PLANNED EXPANSIONS:
+✓ NEA: Target 100+ stations by 2026
+✓ BYD: 18+ additional stations in 2025-26
+✓ Private operators: Multiple entrants
+✓ Solar-powered stations: Pilot projects
+✓ Ultra-fast charging: 150+ kW chargers planned
+
+TECHNOLOGY IMPROVEMENTS:
+- Vehicle-to-Grid (V2G) pilots
+- Battery swapping stations (for commercial vehicles)
+- Wireless charging (future possibility)
+- Smart charging (load balancing)
+- Renewable energy integration
+
+GOVERNMENT SUPPORT:
+- Tax incentives for charging station operators
+- Subsidized electricity for EV charging
+- Highway service area mandates
+- Building code updates (new buildings must have EV charging)
+
+PRIVATE SECTOR:
+- Shopping malls adding chargers
+- Restaurants on highways
+- Petrol stations diversifying to EV charging
+- Parking lots with charging
+
+============================================================
+EMERGENCY CHARGING
+============================================================
+
+IF STRANDED:
+1. Call BYD roadside assistance (24/7)
+2. Towing to nearest charging station (covered under warranty)
+3. Emergency charging service (if available)
+4. Use NEA app to find nearest station
+5. Hotel/resort emergency charging (usually available)
+
+EMERGENCY CHARGING CABLE:
+- BYD vehicles include 220V emergency cable
+- Very slow (5-8 hours for significant charge)
+- Use only at standard household outlets
+- Not for regular use
+- Can get to nearest charging station
+
+RANGE ANXIETY SOLUTIONS:
+✓ Keep charge above 20% always
+✓ Know charging locations on route
+✓ Buffer range (don't push to limits)
+✓ Use eco driving mode
+✓ Plan charging stops in advance
+✓ Join EV owner communities for tips
+
+============================================================
+CHARGING ETIQUETTE
+============================================================
+
+PUBLIC CHARGING MANNERS:
+✓ Don't occupy charger when done (move vehicle)
+✓ Charge to 80% if others waiting (fast charging)
+✓ Park properly (don't block multiple spots)
+✓ Return cable neatly
+✓ Report damaged chargers
+✓ Don't unplug others' vehicles
+✓ Be patient during peak times
+✓ Share charging status in owner groups
+
+PAID STATIONS:
+✓ Pay promptly
+✓ Don't overstay after full charge
+✓ Keep receipts
+
+FREE STATIONS (Hotels/Malls):
+✓ Use only if patronizing business
+✓ Don't abuse free charging
+✓ Thank the provider
+✓ Recommend to other EV owners
+
+============================================================
+CONCLUSION
+============================================================
+
+Nepal's EV charging infrastructure has grown rapidly, with 400+ stations nationwide and expanding networks from NEA, BYD (Cimex), and other manufacturers. BYD owners have access to 14+ dedicated DC fast chargers plus the entire public charging network. The strategic placement of chargers along major highways and in urban centers makes long-distance EV travel feasible across Nepal. With continued expansion plans, government support, and private sector investment, range anxiety is becoming less of a concern. Home charging remains the most economical option for daily use, while public DC fast charging enables convenient long-distance travel. As the network expands further, EV ownership in Nepal continues to become more practical and convenient.
+
+Last Updated: November 2025
+Sources: Cimex Inc., NEA, chargingstationsnepal.com, various manufacturer data
+
+============================================================
+IMPORTANT CONTACTS
+============================================================
+
+BYD/Cimex:
+- Website: www.cimex.com.np
+- 24/7 Roadside Assistance: (Check vehicle manual)
+- Customer Service: (Available on website)
+
+NEA Charging:
+- NEA Charging App: Download from app stores
+- Customer Service: NEA helpline
+
+Emergency:
+- BYD Roadside: (Number in vehicle documents)
+- Nearest Service Center: Use BYD app/website
+- Police: 100
+- Ambulance: 102
+
+For Latest Information:
+- Visit authorized BYD showrooms
+- Check Cimex website regularly
+- Join EV owner communities
+- Follow BYD Nepal social media
+
+============================================================

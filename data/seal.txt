@@ -1,0 +1,615 @@
+BYD SEAL - COMPLETE SPECIFICATIONS AND INFORMATION (NEPAL MARKET 2025)
+
+============================================================
+GENERAL INFORMATION
+============================================================
+
+Official Name: BYD Seal
+Vehicle Type: Premium All-Electric Performance Sedan
+Launch Date in Nepal: January 2024
+Authorized Distributor: Cimex Inc. Pvt. Ltd.
+Platform: BYD e-Platform 3.0
+Design Language: Ocean Aesthetics
+Safety Rating: 5-star Euro NCAP
+Market Positioning: Premium electric sedan competing with Tesla Model 3
+
+============================================================
+PRICING (2025 UPDATED)
+============================================================
+
+VARIANT 1: BYD Seal Dynamic (RWD)
+- Price: Rs. 1,10,00,000 (NPR 1.10 Crore)
+- Battery: 61.44 kWh Blade Battery
+- Range: 460 km (WLTP certified)
+- Motor: 150 kW RWD
+- Drive: Rear-Wheel Drive
+
+VARIANT 2: BYD Seal Premium (RWD)
+- Price: Rs. 1,39,00,000 - Rs. 1,45,50,000 (NPR 1.39-1.45 Crore)
+- Battery: 82.56 kWh Blade Battery
+- Range: 570 km (WLTP certified)
+- Motor: 230 kW RWD
+- Drive: Rear-Wheel Drive
+
+VARIANT 3: BYD Seal Performance (AWD)
+- Price: Rs. 1,95,00,000 (NPR 1.95 Crore)
+- Battery: 82.56 kWh Blade Battery
+- Range: 520 km (WLTP certified)
+- Motor: 390 kW Dual Motor AWD
+- Drive: All-Wheel Drive
+- 0-100 km/h: 3.8 seconds (sports car performance)
+
+Note: Prices increased due to revised EV tax policies (customs duty increased 10-20%, excise duty reduced 10% on Premium and Performance variants).
+
+============================================================
+MOTOR AND PERFORMANCE
+============================================================
+
+DYNAMIC VARIANT (RWD):
+- Motor Type: Single Permanent Magnet Synchronous Motor
+- Motor Position: Rear-mounted
+- Power Output: 150 kW (204 PS / 201 HP)
+- Maximum Torque: 670 Nm
+- Acceleration (0-100 km/h): ~7.5 seconds (estimated)
+- Drive Type: Rear-Wheel Drive (RWD)
+
+PREMIUM VARIANT (RWD):
+- Motor Type: Single Permanent Magnet Synchronous Motor
+- Motor Position: Rear-mounted
+- Power Output: 230 kW (313 PS / 308 HP)
+- Maximum Torque: 670 Nm
+- Acceleration (0-100 km/h): ~5.9 seconds (estimated)
+- Drive Type: Rear-Wheel Drive (RWD)
+
+PERFORMANCE VARIANT (AWD):
+- Motor Type: Dual Permanent Magnet Synchronous Motors
+- Motor Position: Front + Rear (AWD)
+- Power Output: 390 kW (530 PS / 523 HP)
+- Maximum Torque: 670 Nm
+- Acceleration (0-100 km/h): 3.8 seconds (confirmed)
+- Drive Type: All-Wheel Drive (AWD) with intelligent torque distribution
+- Top Speed: Electronically limited (200+ km/h capable)
+
+Transmission: Single-speed automatic (all variants)
+
+============================================================
+BATTERY AND CHARGING
+============================================================
+
+Battery Technology: BYD Blade Battery (Lithium Iron Phosphate - LFP)
+Battery Configuration: Cell-to-Body (CTB) integration
+
+DYNAMIC VARIANT:
+- Capacity: 61.44 kWh
+- Range: 460 km (WLTP)
+- Real-world range: 400-420 km (mixed driving)
+- Chemistry: LFP (Lithium Iron Phosphate)
+
+PREMIUM VARIANT:
+- Capacity: 82.56 kWh
+- Range: 570 km (WLTP)
+- Real-world range: 500-530 km (mixed driving)
+- Chemistry: LFP (Lithium Iron Phosphate)
+
+PERFORMANCE VARIANT:
+- Capacity: 82.56 kWh
+- Range: 520 km (WLTP) - shorter due to higher power consumption
+- Real-world range: 460-490 km (mixed driving)
+- Chemistry: LFP (Lithium Iron Phosphate)
+
+CHARGING SPECIFICATIONS:
+
+DC Fast Charging:
+- Dynamic: 110 kW CCS2 connector
+  * 30-80% in approximately 26-30 minutes
+- Premium: 150 kW CCS2 connector
+  * 30-80% in approximately 26 minutes
+- Performance: 150 kW CCS2 connector
+  * 30-80% in approximately 26 minutes
+
+AC Charging:
+- All variants: 7 kW / 11 kW (Type 2 connector)
+- Dynamic: 0-100% in approximately 9-10 hours (7 kW)
+- Premium/Performance: 0-100% in approximately 12-13 hours (7 kW)
+
+Charging Ports: Integrated on rear left side
+Charging Cable: Type 2 AC and CCS2 DC compatible
+
+BLADE BATTERY CTB TECHNOLOGY:
+- Cell-to-Body integration (battery is structural component)
+- Improved vehicle rigidity and crash safety
+- Space-efficient design
+- Safer than traditional batteries
+- Longer lifespan (3,000+ charge cycles)
+- Thermal management system
+- No thermal runaway risk
+
+============================================================
+DIMENSIONS AND WEIGHT
+============================================================
+
+Length: 4,800 mm
+Width: 1,875 mm
+Height: 1,460 mm (low-slung sedan profile)
+Wheelbase: 2,920 mm (generous interior space)
+
+Ground Clearance: 
+- Standard: 145-150 mm
+- Note: May be customized by BYD Nepal for local conditions
+
+Weight Distribution: Near 50:50 (optimal handling)
+Kerb Weight: 
+- Dynamic: ~1,950 kg
+- Premium: ~2,150 kg
+- Performance: ~2,185 kg
+
+Boot Space: 
+- Rear trunk: 400 liters
+- Front trunk (frunk): 53 liters
+- Total: 453 liters
+
+Seating Capacity: 5 adults
+Drag Coefficient: 0.219 Cd (excellent aerodynamics)
+
+============================================================
+EXTERIOR DESIGN
+============================================================
+
+Design Philosophy: Ocean Aesthetics
+Design Inspiration: Sleek ocean waves and marine elegance
+
+FRONT:
+- Sleek LED headlamps with dynamic turn signals
+- Closed aerodynamic grille (EV-specific)
+- Frameless door design (pillarless when doors open)
+- Lower air intakes for aerodynamics and brake cooling
+- BYD logo prominently displayed
+- Clean, minimalist front fascia
+
+SIDE PROFILE:
+- Coupe-like roofline (sporty silhouette)
+- Flush door handles (electronic/hidden)
+- Character lines running along body
+- 18-inch or 19-inch alloy wheels (variant-dependent)
+- Frameless side windows
+- Chrome or satin window trim
+
+REAR:
+- Full-width LED tail lamp strip
+- Geometric pattern tail lights
+- Integrated rear spoiler (lip spoiler)
+- Clean trunk design
+- Shark fin antenna
+- Dual-tone bumper design
+
+SPECIAL FEATURES:
+- Frameless doors (all four doors)
+- Electronic hidden door handles (flush with body)
+- Aerodynamic wheel designs
+- Panoramic glass roof (fixed)
+
+COLOR OPTIONS:
+- Available colors include premium metallic and pearl finishes
+- Typical options: Black, White, Silver, Blue, Grey
+- Specific Nepal availability may vary
+
+============================================================
+INTERIOR DESIGN AND FEATURES
+============================================================
+
+Interior Theme: Luxurious and futuristic with premium materials
+Color Schemes: Multiple options available
+
+DASHBOARD AND DIGITAL DISPLAYS:
+- 15.6-inch rotating central touchscreen (landscape/portrait)
+  * Rotating mechanism for optimal viewing
+  * High-resolution display
+  * Fast response time
+  * BYD OS 4.0 operating system
+  * App store functionality
+  * Web browser
+- 10.25-inch full LCD digital instrument cluster
+  * Customizable display modes
+  * Navigation display
+  * Energy flow visualization
+  * ADAS information
+  * Trip computer
+
+STEERING WHEEL:
+- Multi-function leather-wrapped steering wheel
+- Heating function (selected variants)
+- Controls for:
+  * Audio system
+  * Phone/voice commands
+  * Cruise control/ACC
+  * Driver assistance features
+  * Instrument cluster displays
+
+SEATING:
+- Sport-inspired integrated seats (ergonomic design)
+- Premium Nappa leather upholstery
+- Driver seat: 8-way power adjustment with memory function
+- Passenger seat: 6-way power adjustment
+- Front seats: Ventilated and heated
+- Rear seats: Heating function
+- Lumbar support (driver and passenger)
+- Side bolsters for lateral support
+
+COMFORT AND CONVENIENCE:
+- Panoramic glass roof (fixed, non-opening)
+  * UV protection
+  * Heat insulation
+- Dual-zone automatic climate control
+  * Independent temperature control
+  * Air purification system
+  * PM2.5 filter
+- Ambient lighting (multi-color, customizable)
+- Wireless phone charging pad (up to 50W)
+- Keyless entry system
+- Push-button start
+- Electronic gear selector
+- Electric trunk with kick sensor
+- Auto-dimming rearview mirrors
+- Electrochromic side mirrors (auto-dimming)
+- Sunvisors with illuminated vanity mirrors
+- Multiple storage compartments
+- Cup holders (front and rear)
+- Center console storage with cooling/warming function
+
+AUDIO AND CONNECTIVITY:
+- 12-speaker premium audio system (Dynaudio or equivalent)
+  * Immersive surround sound
+  * Subwoofer included
+- DiLink 4.0 intelligent connectivity system
+- Voice control (natural language processing)
+- Bluetooth 5.0 connectivity
+- Multiple USB-C charging ports
+- Smartphone integration:
+  * Wireless Apple CarPlay
+  * Android Auto (wired/wireless depending on variant)
+- 4G LTE connectivity
+- Wi-Fi hotspot capability
+- OTA (Over-The-Air) software updates
+
+SAFETY FEATURES:
+- 9 airbags (top trim):
+  * Dual front airbags
+  * Front side airbags
+  * Full-length curtain airbags
+  * Rear side airbags
+  * Knee airbag (driver)
+- Standard variants: 6-8 airbags
+- High-tensile strength steel body structure
+- ABS with EBD
+- Traction Control System (TCS)
+- Electronic Stability Program (ESP)
+- Hill Assist Control (HAC)
+- Hill Descent Control (HDC)
+- Electronic Parking Brake (EPB) with Auto Hold
+- TPMS (Tire Pressure Monitoring System)
+- ISOFIX child seat mounts (rear seats)
+
+ADVANCED DRIVER ASSISTANCE SYSTEMS (DiPilot ADAS):
+- Adaptive Cruise Control (ACC) with Stop & Go
+- Lane Keeping Assist (LKA)
+- Lane Departure Warning (LDW)
+- Lane Centering Assist (LCA)
+- Automatic Emergency Braking (AEB)
+- Forward Collision Warning (FCW)
+- Rear Cross Traffic Alert (RCTA)
+- Blind Spot Monitoring (BSM)
+- Door Open Warning (DOW)
+- 360-degree surround-view camera system (high resolution)
+- Transparent Chassis view
+- Front and rear parking sensors
+- Automatic parking assist
+- Traffic Sign Recognition (TSR)
+- Driver Attention Warning
+- Intelligent High Beam Control
+
+============================================================
+SUSPENSION AND CHASSIS
+============================================================
+
+Front Suspension: Double wishbone independent suspension
+Rear Suspension: Multi-link independent suspension
+
+Suspension Tuning: Sport-oriented with comfort balance
+Adjustable Damping: Electronic damping control (Performance variant)
+
+Front Brakes: Ventilated disc brakes (large diameter)
+Rear Brakes: Ventilated disc brakes
+
+Braking Features:
+- Regenerative braking (adjustable levels)
+- ABS with EBD and Brake Assist
+- Emergency brake prefill
+- Electronic Parking Brake with Auto Hold
+- Brake-by-wire system
+
+Steering:
+- Electric Power Steering (EPS)
+- Variable ratio steering
+- Sport mode with heavier feel
+- Turning radius: ~5.5 meters
+
+Drive Modes:
+- ECO: Maximum efficiency
+- Normal: Balanced performance
+- Sport: Maximum performance
+- Snow: Enhanced traction control (AWD variant)
+- Custom: User-defined settings
+
+============================================================
+WHEELS AND TIRES
+============================================================
+
+Wheel Options:
+- 18-inch alloy wheels (standard on Dynamic)
+- 19-inch alloy wheels (Premium and Performance)
+- Aerodynamic wheel designs
+
+Tire Specifications:
+- 235/45 R18 or 235/40 R19 (variant-dependent)
+- Low rolling resistance tires for efficiency
+- Performance tires on Performance variant
+
+Spare Tire: Tire repair kit and inflator (no physical spare)
+
+============================================================
+WARRANTY AND SERVICE
+============================================================
+
+INDUSTRY-LEADING WARRANTY (2025):
+
+Battery Warranty: 10 years or 200,000 km
+- Covers battery capacity and performance
+- Replacement if degradation exceeds acceptable levels
+
+Motor Warranty: 10 years or 200,000 km
+- Covers electric motors and drivetrain
+
+Vehicle Components: 5 years or 125,000 km
+- Includes: Lighting, TPMS, suspension, ball joints
+
+General Parts: 7.5 years or 187,500 km
+- Excludes consumables
+
+Whole Vehicle: Comprehensive coverage
+
+SERVICE:
+- Recommended interval: Every 10,000 km or 12 months
+- 13+ authorized service centers across Nepal
+- Trained technicians
+- Genuine parts availability
+- 24/7 roadside assistance
+- Mobile service available in select areas
+
+============================================================
+TECHNOLOGY HIGHLIGHTS
+============================================================
+
+1. BYD e-Platform 3.0:
+- 8-in-1 integrated electric drive system
+- Efficient heat pump technology
+- Wide temperature range operation
+- Optimized energy management
+
+2. Cell-to-Body (CTB) Battery Integration:
+- Battery pack is structural component
+- Improved torsional rigidity
+- Enhanced crash safety
+- Better space utilization
+
+3. DiPilot ADAS Suite:
+- Comprehensive driver assistance
+- Camera + radar + ultrasonic sensors
+- Future-ready for Level 3 autonomy
+
+4. DiLink 4.0 OS:
+- Advanced infotainment
+- OTA updates
+- App ecosystem
+- Cloud connectivity
+
+5. iTAC Intelligent Torque Adaption (AWD):
+- Real-time torque distribution
+- Improved handling and stability
+- Enhanced performance in all conditions
+
+============================================================
+PERFORMANCE HIGHLIGHTS
+============================================================
+
+PERFORMANCE VARIANT SPECIFICATIONS:
+- 0-100 km/h: 3.8 seconds (supercar territory)
+- Power-to-weight: Better than many sports cars
+- Instant torque delivery from dual motors
+- Launch control system
+- Sport+ driving mode
+- Enhanced stability control
+
+Handling Characteristics:
+- 50:50 weight distribution (RWD variants)
+- Low center of gravity (battery in floor)
+- Sport-tuned suspension
+- Precise steering response
+- Minimal body roll
+
+Track-Ready Features (Performance variant):
+- High-performance brakes
+- Sport tires
+- Enhanced cooling systems
+- Performance-oriented ESC calibration
+
+============================================================
+COMPETITORS IN NEPAL
+============================================================
+
+Primary Competitor:
+- Tesla Model 3 (significantly more expensive)
+
+Price Comparison:
+- BYD Seal Dynamic: Rs. 1.10 Crore
+- Tesla Model 3: Rs. 1.8-2.5 Crore (estimated)
+
+Competitive Advantages:
+- More affordable than Tesla Model 3
+- Longer warranty (10 years vs Tesla's 8 years)
+- Local service network (13+ centers)
+- Blade Battery safety
+- More features for the price
+
+Competitive Disadvantages:
+- Less established premium brand perception
+- No Supercharger network (Tesla-exclusive)
+- Newer entrant to premium segment
+
+============================================================
+IDEAL USE CASES
+============================================================
+
+Best For:
+✓ Premium sedan buyers seeking EV alternative
+✓ Performance enthusiasts (Performance variant)
+✓ Long-distance commuters (570 km range)
+✓ Tech-savvy professionals
+✓ Environmental consciousness with luxury
+✓ City and highway driving
+
+Considerations:
+⚠ Low ground clearance (145-150mm) - not ideal for rough terrain
+⚠ Higher price point than mass-market EVs
+⚠ Charging infrastructure needed for long trips
+⚠ Steep driveways may be challenging
+
+============================================================
+CHARGING INFRASTRUCTURE
+============================================================
+
+Dedicated BYD Charging Stations:
+- Available at BYD showrooms and service centers
+- DC fast charging compatible
+- Free or subsidized charging for initial period
+
+Public Charging:
+- NEA: 62 charging stations on highways
+- Total network: 400+ chargers nationwide
+- CCS2 standard compatibility
+
+Home Charging:
+- 7 kW / 11 kW AC wallbox available
+- Installation service provided by Cimex
+- Overnight charging convenient for daily use
+
+Charging Costs:
+- Public DC: Rs. 25-35 per kWh
+- Home AC: Rs. 10-12 per kWh
+- Full charge cost: Rs. 800-1,000 (Dynamic) to Rs. 1,000-1,200 (Premium/Performance)
+
+============================================================
+OWNERSHIP EXPERIENCE
+============================================================
+
+Pros:
++ Stunning design and premium feel
++ Exceptional performance (especially Performance variant)
++ Long range (up to 570 km)
++ Advanced technology and features
++ 5-star Euro NCAP safety rating
++ 10-year battery and motor warranty
++ Lower running costs than luxury sedans
++ Frameless doors (unique feature)
++ Sports car-like acceleration (Performance)
++ Comprehensive ADAS features
+
+Cons:
+- High purchase price
+- Low ground clearance for Nepal terrain
+- Limited color options initially
+- Charging time vs refueling
+- Resale value uncertainty
+- Smaller trunk vs traditional sedans
+- Not suitable for rough roads
+
+Customer Profile:
+- Professionals and business owners
+- Premium car buyers
+- Performance car enthusiasts
+- Early adopters of EV technology
+- Environmentally conscious luxury buyers
+
+============================================================
+ENVIRONMENTAL IMPACT
+============================================================
+
+Zero Emissions: No tailpipe emissions
+Energy Efficiency: ~14-16 kWh/100km (Dynamic/Premium)
+Sustainable Materials: Eco-conscious interior materials
+
+Running Cost Comparison:
+- BYD Seal: Rs. 2-3 per km
+- BMW 3 Series: Rs. 12-15 per km
+- Annual savings: Rs. 150,000-200,000 (for 15,000 km/year)
+
+Carbon Footprint:
+- Significantly lower than petrol/diesel sedans
+- Depends on electricity generation source
+- Nepal's hydropower makes EVs even cleaner
+
+============================================================
+FREQUENTLY ASKED QUESTIONS
+============================================================
+
+Q: How does BYD Seal compare to Tesla Model 3?
+A: More affordable, longer warranty, similar range and features. Tesla has stronger brand perception and Supercharger network.
+
+Q: Is 145mm ground clearance sufficient for Nepal?
+A: Adequate for paved roads and moderate speed bumps. Not ideal for unpaved roads or steep driveways. BYD Nepal may customize clearance.
+
+Q: How fast does it charge?
+A: 30-80% in 26-30 minutes with 150 kW DC fast charger. Full charge at home takes 10-13 hours.
+
+Q: What's the real-world range?
+A: Dynamic: 400-420 km, Premium: 500-530 km, Performance: 460-490 km in mixed driving.
+
+Q: Is it worth the price?
+A: For premium sedan buyers seeking EV alternative, yes. Significantly cheaper than Tesla with comparable features.
+
+Q: How reliable is BYD?
+A: BYD is world's largest EV manufacturer with proven track record. 10-year warranty demonstrates confidence.
+
+Q: Can I use any charging station?
+A: Yes, compatible with standard CCS2 (DC) and Type 2 (AC) chargers used in Nepal.
+
+Q: What about maintenance costs?
+A: Lower than petrol/diesel sedans. No oil changes, fewer moving parts. Mainly tire rotations and brake inspections.
+
+============================================================
+CONTACT INFORMATION
+============================================================
+
+Authorized Distributor: Cimex Inc. Pvt. Ltd.
+Website: www.cimex.com.np
+
+Showrooms:
+- Kathmandu (Naxal - Flagship)
+- Pokhara
+- Other major cities
+
+For inquiries:
+- Visit website for contact details
+- Book test drives online
+- Check current pricing and availability
+
+============================================================
+CONCLUSION
+============================================================
+
+The BYD Seal represents a compelling premium electric sedan option in Nepal, offering Tesla Model 3 alternatives at a more accessible price point. With its stunning Ocean Aesthetics design, impressive performance (especially the 3.8-second 0-100 km/h Performance variant), advanced technology, and comprehensive 10-year warranty, it targets discerning buyers seeking luxury, performance, and sustainability. While the higher price point and lower ground clearance may limit its appeal to some buyers, those in the premium sedan segment will find the Seal offers exceptional value, cutting-edge EV technology, and a unique combination of style and substance.
+
+Last Updated: November 2025
+Document Version: 2.0
+Source: Official BYD Nepal, Cimex Inc., automotive publications
+
+============================================================

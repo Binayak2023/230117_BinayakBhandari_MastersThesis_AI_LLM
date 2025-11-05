@@ -1,0 +1,101 @@
+id,query,reference_answer
+Q1,What is the battery capacity of the BYD Atto 3?,The BYD Atto 3 has a 60.5 kWh Blade Battery.
+Q2,What is the WLTP range of the BYD Atto 3?,The BYD Atto 3 offers a range of approximately 420 km under the WLTP cycle.
+Q3,What type of battery technology does the Atto 3 use?,It uses BYD's Blade Battery based on lithium iron phosphate (LFP) chemistry.
+Q4,How long does it take to charge the BYD Atto 3 using an AC charger?,Using a 7 kW AC charger, the Atto 3 charges fully in about 9.5 hours.
+Q5,How long does it take to charge the Atto 3 with a DC fast charger?,Using an 80 kW DC charger, the Atto 3 can charge from 30% to 80% in about 29 minutes.
+Q6,What is the motor power output of the BYD Atto 3?,The Atto 3 produces 150 kW and 310 Nm of torque.
+Q7,Is the BYD Atto 3 front-wheel or rear-wheel drive?,The BYD Atto 3 is a front-wheel-drive electric SUV.
+Q8,What is the top speed of the BYD Atto 3?,The top speed is around 160 km/h.
+Q9,What drive modes are available in the BYD Atto 3?,It includes Eco, Normal, and Sport driving modes.
+Q10,What is the boot capacity of the BYD Atto 3?,The boot space is approximately 440 litres.
+Q11,What is the ground clearance of the BYD Atto 3?,Ground clearance is about 175 mm.
+Q12,How much warranty does BYD offer for the Atto 3 battery?,BYD provides an eight-year or 160,000 km battery warranty.
+Q13,What infotainment system is in the BYD Atto 3?,It features a 12.8-inch rotating touchscreen infotainment system.
+Q14,Does the Atto 3 support Android Auto and Apple CarPlay?,Yes, it supports both Android Auto and Apple CarPlay.
+Q15,How many airbags does the BYD Atto 3 include?,It is equipped with seven airbags.
+Q16,Does the BYD Atto 3 have regenerative braking?,Yes, the Atto 3 includes adjustable regenerative braking modes.
+Q17,What is the length of the BYD Atto 3?,The Atto 3 is approximately 4,455 mm long.
+Q18,What safety rating does the BYD Atto 3 have?,It achieved a five-star Euro NCAP safety rating.
+Q19,What is the kerb weight of the BYD Atto 3?,The kerb weight is around 1,750 kg.
+Q20,Does the Atto 3 support vehicle-to-load functionality?,Yes, it supports V2L with a maximum output of 3.3 kW.
+Q21,When was the BYD Atto 3 launched in Nepal?,The BYD Atto 3 was officially launched in Nepal in 2022.
+Q22,Who is the authorized distributor of BYD in Nepal?,Cimex Inc. Pvt. Ltd. is the authorized distributor of BYD in Nepal.
+Q23,What is the price range of the BYD Atto 3 in Nepal?,The Atto 3 is priced around NPR 55 to 66 lakh depending on variant.
+Q24,What is the battery voltage of the Atto 3?,The system voltage is approximately 403 V.
+Q25,What transmission does the BYD Atto 3 use?,It uses a single-speed automatic transmission.
+Q26,Does the Atto 3 have a heat pump system?,Yes, it includes a heat pump for efficient thermal management.
+Q27,What is the wheelbase of the BYD Atto 3?,The wheelbase measures 2,720 mm.
+Q28,How many seats are in the BYD Atto 3?,It is a five-seater SUV.
+Q29,Does the BYD Atto 3 have a sunroof?,Yes, it features a panoramic sunroof.
+Q30,What type of suspension is used in the Atto 3?,It has a MacPherson strut front and torsion-beam rear suspension.
+Q31,What is the tire size of the BYD Atto 3?,The standard tire size is 215/55 R18.
+Q32,What braking system is used in the Atto 3?,It uses ventilated disc brakes on all four wheels.
+Q33,Does the Atto 3 have ABS and EBD?,Yes, it includes ABS with EBD and traction control.
+Q34,Does the BYD Atto 3 feature adaptive cruise control?,Yes, adaptive cruise control is part of its ADAS package.
+Q35,Does the Atto 3 include lane-keep assist?,Yes, it offers lane-keeping assist and departure warning.
+Q36,Does it have blind-spot monitoring?,Yes, blind-spot monitoring is included in the safety suite.
+Q37,Does the Atto 3 have a 360-degree camera?,Yes, a 360-degree surround-view camera is provided.
+Q38,Does the Atto 3 have parking sensors?,Yes, it includes front and rear parking sensors.
+Q39,What is the turning radius of the BYD Atto 3?,The turning radius is approximately 5.3 metres.
+Q40,What is the battery warranty period for the motor and controller?,The electric motor and controller carry an eight-year or 150,000 km warranty.
+Q41,Does the BYD Atto 3 have an electronic parking brake?,Yes, it features an electronic parking brake with auto-hold.
+Q42,What is the charging port type of the BYD Atto 3?,It uses a Type 2 connector for AC and CCS2 for DC fast charging.
+Q43,What is the seating material in the BYD Atto 3?,It has synthetic leather upholstery.
+Q44,Does the Atto 3 have ambient interior lighting?,Yes, it offers 31-color ambient lighting.
+Q45,Does the infotainment screen rotate automatically?,Yes, the 12.8-inch display can rotate between portrait and landscape modes.
+Q46,Does BYD Atto 3 have voice control?,Yes, voice control is available for navigation and multimedia.
+Q47,Does the Atto 3 support over-the-air updates?,Yes, OTA software updates are supported.
+Q48,Does the Atto 3 have wireless phone charging?,Yes, a 15-watt wireless charger is provided.
+Q49,What is the maximum torque of the Atto 3?,The electric motor delivers 310 Nm of torque.
+Q50,What is the combined power output of the BYD Dolphin?,The Dolphin produces 70 kW of power.
+Q51,What is the battery capacity of the BYD Dolphin?,The Dolphin has a 44.9 kWh battery pack.
+Q52,What is the range of the BYD Dolphin?,The Dolphin can travel up to 405 km on a single charge (NEDC).
+Q53,What type of battery chemistry does the Dolphin use?,It uses BYD's Blade Battery with LFP chemistry.
+Q54,What is the top speed of the BYD Dolphin?,The top speed is around 150 km/h.
+Q55,How long does the Dolphin take to charge using a DC fast charger?,It can charge from 30% to 80% in approximately 30 minutes.
+Q56,Does the BYD Dolphin support Android Auto?,Yes, Android Auto and Apple CarPlay are supported.
+Q57,How many airbags does the BYD Dolphin have?,It is equipped with six airbags.
+Q58,What is the length of the BYD Dolphin?,The Dolphin measures about 4,070 mm in length.
+Q59,What is the ground clearance of the BYD Dolphin?,It offers 140 mm of ground clearance.
+Q60,Does the BYD Dolphin feature regenerative braking?,Yes, it has regenerative braking for energy recovery.
+Q61,Does the BYD Dolphin have V2L function?,Yes, it supports vehicle-to-load up to 3.3 kW.
+Q62,What is the motor power of the BYD Seal?,The BYD Seal has dual motors with up to 390 kW combined output.
+Q63,What is the 0–100 km/h acceleration time of the BYD Seal?,It can accelerate from 0 to 100 km/h in 3.8 seconds.
+Q64,What is the range of the BYD Seal?,The Seal offers a WLTP range of up to 570 km.
+Q65,What battery technology does the BYD Seal use?,It also uses the Blade Battery with LFP cells.
+Q66,Does the BYD Seal have AWD?,Yes, the performance variant offers all-wheel drive.
+Q67,What type of suspension does the Seal have?,It features double-wishbone front and five-link rear suspension.
+Q68,What is the boot space of the BYD Seal?,Combined boot and frunk volume is about 402 litres.
+Q69,What safety rating has the BYD Seal received?,It has achieved a five-star C-NCAP safety rating.
+Q70,Does the BYD Seal support OTA updates?,Yes, it supports over-the-air software updates.
+Q71,What infotainment size is in the BYD Seal?,A 15.6-inch rotating touchscreen is standard.
+Q72,Does the BYD Seal have autonomous driving assist?,Yes, it features BYD's advanced driver assistance system.
+Q73,Does BYD provide roadside assistance in Nepal?,Yes, BYD provides 24-hour roadside assistance via Cimex Nepal.
+Q74,What kind of charger is provided with BYD vehicles in Nepal?,A 7 kW home AC wall charger is included.
+Q75,Are BYD vehicles eligible for government EV incentives in Nepal?,Yes, they qualify for reduced customs and excise duties.
+Q76,What is the BYD service interval in Nepal?,Service is recommended every 10,000 km or six months.
+Q77,Where is the BYD service center located in Kathmandu?,It is located in Naxal, Kathmandu under Cimex Inc.
+Q78,Does BYD provide mobile service vans in Nepal?,Yes, mobile service vans operate in major cities.
+Q79,What warranty coverage does BYD provide for the whole vehicle?,A six-year or 150,000 km general vehicle warranty is offered.
+Q80,Are spare parts for BYD available in Nepal?,Yes, genuine parts are stocked by Cimex service centers.
+Q81,Does BYD have a smartphone app for vehicle monitoring?,Yes, the BYD mobile app allows remote status monitoring.
+Q82,Can BYD vehicles pre-condition cabin temperature remotely?,Yes, remote pre-conditioning is available through the app.
+Q83,Does the BYD Atto 3 have ISOFIX child-seat anchors?,Yes, ISOFIX mounts are provided in the rear seats.
+Q84,Is the BYD Atto 3 equipped with traction control?,Yes, traction and stability control systems are standard.
+Q85,Does the Atto 3 have automatic emergency braking?,Yes, AEB is part of the safety package.
+Q86,Does the Atto 3 include hill-descent control?,Yes, hill-descent control is available.
+Q87,Does the BYD Atto 3 support keyless entry?,Yes, it features keyless entry and push-button start.
+Q88,What is the interior theme of the BYD Atto 3?,It has a gym-inspired interior theme with blue and grey tones.
+Q89,What audio system is included in the BYD Atto 3?,A six-speaker audio system is standard.
+Q90,Does the Atto 3 have rear air-conditioning vents?,Yes, rear AC vents are provided.
+Q91,Does the BYD Atto 3 include wireless updates for navigation?,Yes, map and navigation data update wirelessly.
+Q92,What is the energy consumption of the Atto 3?,Energy use is approximately 15.6 kWh per 100 km.
+Q93,Does BYD offer an extended warranty option?,Yes, extended warranty packages are available at extra cost.
+Q94,Is the BYD Atto 3 suitable for fast charging in Nepal?,Yes, it supports 80 kW DC charging compatible with Nepal's stations.
+Q95,Does BYD provide home charger installation in Nepal?,Yes, installation service is offered through Cimex technicians.
+Q96,Does BYD support solar charging integration?,Yes, BYD chargers can integrate with rooftop solar systems.
+Q97,Can BYD vehicles operate in flood or heavy rain conditions?,Yes, they are IP67 rated for water resistance.
+Q98,What navigation system does BYD use?,It uses built-in GPS with online map connectivity.
+Q99,Does the BYD Atto 3 include a digital driver display?,Yes, it has a 5-inch fully digital instrument cluster.
+Q100,What is the warranty on the electric motor for the Atto 3?,The electric motor has an eight-year or 150,000 km warranty.

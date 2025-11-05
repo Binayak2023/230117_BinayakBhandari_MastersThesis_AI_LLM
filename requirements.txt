@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-openai
+tiktoken
+faiss-cpu
+sentence-transformers
+python-dotenv
+pypdf
+unstructured
+langchain-community

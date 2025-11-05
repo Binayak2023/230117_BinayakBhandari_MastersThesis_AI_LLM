@@ -1,0 +1,585 @@
+BYD WARRANTY TERMS AND CONDITIONS - NEPAL (2025 UPDATED)
+
+============================================================
+OFFICIAL WARRANTY PROVIDER
+============================================================
+
+Warranty Provider: Cimex Inc. Pvt. Ltd.
+Authorized Distributor: BYD Electric Vehicles in Nepal
+Effective Date: April 2025 (Updated Extended Warranty)
+Applies To: All BYD vehicles sold in Nepal through authorized channels
+
+============================================================
+INDUSTRY-LEADING WARRANTY OVERVIEW
+============================================================
+
+BYD Nepal offers one of the most comprehensive warranties in the EV industry:
+
+EXTENDED WARRANTY (2025 UPDATE):
+✓ Battery: 10 years or 200,000 km
+✓ Motor: 10 years or 200,000 km  
+✓ Vehicle Components: 5 years or 125,000 km
+✓ General Parts: 7.5 years or 187,500 km
+
+PREVIOUS WARRANTY (Before April 2025):
+- Battery: 8 years or 160,000 km
+- Motor: 8 years or 150,000 km
+- Components: 4 years or 100,000 km
+- General Parts: 6 years or 150,000 km
+
+Note: All vehicles purchased after April 2025 receive the extended warranty automatically.
+
+============================================================
+DETAILED WARRANTY COVERAGE
+============================================================
+
+1. BATTERY PACK WARRANTY
+Duration: 10 years OR 200,000 kilometers (whichever comes first)
+Previous: 8 years OR 160,000 km
+
+COVERAGE INCLUDES:
+✓ Battery cell degradation beyond acceptable limits
+✓ Battery management system (BMS) failures
+✓ Cooling/thermal management system defects
+✓ High-voltage battery pack assembly defects
+✓ Manufacturing defects in battery components
+✓ Connector and wiring faults within battery pack
+✓ Battery safety systems malfunctions
+
+BATTERY CAPACITY GUARANTEE:
+- Year 1-3: Minimum 90% capacity retention
+- Year 4-6: Minimum 80% capacity retention
+- Year 7-10: Minimum 70% capacity retention
+
+If capacity falls below these thresholds due to manufacturing defects, BYD will:
+a) Repair the affected cells/modules
+b) Replace defective components
+c) Replace entire battery pack (if necessary)
+
+EXCLUSIONS:
+✗ Normal wear and degradation within acceptable limits
+✗ Damage from accidents or collisions
+✗ Unauthorized modifications or repairs
+✗ Submersion in water/flooding
+✗ Use of non-BYD approved charging equipment
+✗ Neglect, abuse, or misuse
+✗ Failure to follow maintenance schedule
+✗ Use in commercial applications not approved
+✗ Racing, off-road use, or overloading
+✗ Force majeure events (natural disasters)
+
+---
+
+2. ELECTRIC MOTOR WARRANTY
+Duration: 10 years OR 200,000 kilometers (whichever comes first)
+Previous: 8 years OR 150,000 km
+
+COVERAGE INCLUDES:
+✓ Permanent magnet synchronous motor (PMSM) defects
+✓ Motor controller failures
+✓ Inverter system malfunctions
+✓ Cooling system for motor defects
+✓ Power electronics defects
+✓ Reduction gear/transmission defects
+✓ Motor mounts and structural components
+✓ Electrical connections and wiring
+
+COVERS:
+- Repair of motor components
+- Replacement of defective parts
+- Complete motor replacement if necessary
+- Software updates for motor control
+
+EXCLUSIONS:
+✗ Wear and tear from normal use
+✗ Damage from improper maintenance
+✗ Use beyond specified limits (overloading)
+✗ Unauthorized modifications
+✗ Accident damage
+✗ Environmental damage (flooding, fire)
+✗ Neglect or abuse
+
+---
+
+3. VEHICLE COMPONENTS WARRANTY
+Duration: 5 years OR 125,000 kilometers (whichever comes first)
+Previous: 4 years OR 100,000 km
+
+COVERAGE INCLUDES:
+✓ Exterior and interior lighting systems
+✓ LED headlamps, tail lamps, fog lamps
+✓ DRLs (Daytime Running Lights)
+✓ Tire Pressure Monitoring System (TPMS) modules
+✓ Suspension components:
+  - MacPherson struts
+  - Multi-link assemblies
+  - Shock absorbers
+  - Springs
+✓ Ball joints and control arms
+✓ Steering components (excluding wear items)
+✓ Brake calipers and brake system components
+✓ HVAC system components
+✓ Power windows and mirrors
+✓ Sunroof mechanisms
+
+EXCLUSIONS:
+✗ Bulbs and fuses (consumables)
+✗ Brake pads and discs (wear items)
+✗ Tire wear
+✗ Paint and body panels (unless manufacturing defect)
+✗ Glass breakage (unless manufacturing defect)
+
+---
+
+4. GENERAL VEHICLE PARTS WARRANTY
+Duration: 7.5 years OR 187,500 kilometers (whichever comes first)
+Previous: 6 years OR 150,000 km
+
+COVERAGE INCLUDES:
+✓ All vehicle parts not otherwise specified
+✓ Body structure and panels (manufacturing defects)
+✓ Interior trim components
+✓ Seats and adjustment mechanisms
+✓ Infotainment system hardware
+✓ Digital instrument cluster
+✓ Safety systems (airbags, sensors)
+✓ ADAS components (cameras, radars)
+✓ Electrical wiring and components
+✓ Charging port and onboard charger
+✓ Door locks and handles
+✓ Trunk/hatch mechanisms
+
+SPECIFICALLY EXCLUDED (Consumables & Wear Items):
+✗ Engine oils, coolants, brake fluid
+✗ Wiper blades
+✗ Air filters (cabin and HVAC)
+✗ Brake pads and discs
+✗ Tires (covered by tire manufacturer)
+✗ 12V auxiliary battery (separate warranty)
+✗ Charging cables and portable chargers
+✗ Refrigerants
+✗ Cleaning and maintenance chemicals
+✗ Body cosmetics (scratches, dents from use)
+✗ Interior wear (seat covers, carpet stains)
+
+---
+
+5. WHOLE VEHICLE WARRANTY
+Duration: 8 years OR 160,000 kilometers
+Comprehensive coverage on entire vehicle
+
+INCLUDES:
+- All systems and components
+- Manufacturing defects
+- Premature failures due to defects
+- Workmanship issues
+
+NOTE: Specific component warranties (battery, motor, etc.) may extend beyond whole vehicle warranty.
+
+---
+
+6. PAINT AND CORROSION WARRANTY
+Duration: 3 years for paint, 12 years for perforation corrosion
+
+PAINT WARRANTY (3 years):
+✓ Manufacturing defects in paint application
+✓ Peeling, bubbling, or cracking (not from damage)
+
+ANTI-CORROSION WARRANTY (12 years):
+✓ Perforation rust (rust-through of body panels)
+✓ Manufacturing defects in rust protection
+
+EXCLUSIONS:
+✗ Stone chips, scratches, environmental damage
+✗ Surface rust on undercarriage (not perforation)
+✗ Damage from accidents or repairs
+✗ Neglect of recommended maintenance
+
+============================================================
+WARRANTY TERMS AND CONDITIONS
+============================================================
+
+1. WARRANTY VALIDITY:
+- Starts from date of first registration
+- Valid only through authorized BYD service centers
+- Requires regular maintenance as per schedule
+- Service history must be documented in service booklet
+
+2. MAINTENANCE REQUIREMENTS:
+To maintain warranty validity, owners must:
+✓ Follow recommended service schedule:
+  - Atto 3/Dolphin: Every 10,000 km or 12 months
+  - Seal: Every 10,000 km or 12 months
+✓ Use only authorized BYD service centers
+✓ Use genuine BYD parts
+✓ Keep service records updated
+✓ Report issues promptly (don't continue driving with known problems)
+
+3. TRANSFERABILITY:
+- Warranty is transferable to subsequent owners
+- Must be transferred through authorized dealer
+- Service history must be complete and verified
+- Transfer fee may apply (typically Rs. 5,000-10,000)
+- Remaining warranty period continues
+- This enhances resale value significantly!
+
+4. GEOGRAPHICAL LIMITATION:
+- Valid only within Nepal
+- Service through Cimex-authorized centers only
+- Not valid internationally
+- For international travel, check BYD global service
+
+5. CLAIM PROCESS:
+a) Contact nearest BYD service center
+b) Book appointment
+c) Bring vehicle for inspection
+d) Service center diagnoses issue
+e) If covered: Repair/replacement at no cost
+f) If not covered: Estimate provided for approval
+g) Documentation provided for records
+
+6. REPAIR AUTHORIZATION:
+- All warranty repairs must be authorized by Cimex
+- Unauthorized repairs void warranty
+- In emergencies, contact Cimex helpline first
+- Retain all repair documentation
+
+7. DISPUTE RESOLUTION:
+- Disputes handled by Cimex customer service
+- Escalation process available
+- Final decision by Cimex management
+- Legal recourse as per Nepali consumer law
+
+============================================================
+SPECIFIC EXCLUSIONS (ALL WARRANTIES)
+============================================================
+
+WARRANTY VOID IF:
+✗ Odometer tampered or disconnected
+✗ Vehicle used for racing or competitions
+✗ Modifications to vehicle (including software)
+✗ Non-genuine parts installed
+✗ Repairs at unauthorized service centers
+✗ Neglect of maintenance schedule
+✗ Commercial use (taxi, rental) unless approved
+✗ Overloading beyond specifications
+✗ Towing beyond rated capacity
+
+NOT COVERED:
+✗ Accident damage
+✗ Fire damage (unless manufacturing defect)
+✗ Theft or vandalism
+✗ Natural disasters (floods, earthquakes, lightning)
+✗ War, riots, civil commotion
+✗ Chemical contamination
+✗ Rodent damage
+✗ Normal wear and tear
+✗ Consumable items
+✗ Cosmetic issues that don't affect function
+✗ Noise or vibration within normal range
+✗ Software bugs (unless safety-critical)
+
+MAINTENANCE-RELATED EXCLUSIONS:
+✗ Failure to change fluids per schedule
+✗ Using wrong fluids/lubricants
+✗ Driving with known defects
+✗ Ignoring warning lights
+✗ Delayed reporting of issues
+
+============================================================
+BATTERY-SPECIFIC TERMS
+============================================================
+
+BLADE BATTERY COVERAGE:
+BYD's Blade Battery has additional coverage due to its advanced technology:
+
+SPECIAL PROVISIONS:
+1. Cell-level diagnostics included
+2. Remote monitoring capability
+3. Preventive maintenance alerts
+4. Thermal management system checks
+5. Battery health reports on request
+
+CAPACITY DEGRADATION:
+Normal degradation patterns:
+- 5-10% in first 5 years (acceptable)
+- 10-20% in 5-10 years (acceptable)
+- Beyond 30% in 10 years (covered if manufacturing defect)
+
+BATTERY REPLACEMENT PROCESS:
+If replacement needed:
+1. Diagnostic test at service center
+2. Battery health report generated
+3. Approval from BYD technical team
+4. Replacement scheduled (new or reconditioned)
+5. Old battery disposed per environmental regulations
+6. New battery inherits remaining warranty period
+
+PRORATED WARRANTY:
+- Full coverage for defects within warranty period
+- Capacity guarantee as specified
+- No pro-rating for genuine manufacturing defects
+
+============================================================
+MOTOR WARRANTY SPECIFICS
+============================================================
+
+COVERAGE DETAILS:
+- Front and rear motors (AWD variants)
+- Power electronics (inverter, controller)
+- Reduction gear
+- Motor mounts
+- Cooling systems
+
+PERFORMANCE GUARANTEE:
+Motors should maintain:
+- Rated power output
+- Torque delivery
+- Efficiency within specifications
+- Noise levels within acceptable range
+
+FAILURE INDICATORS:
+Covered symptoms:
+- Unusual noises (grinding, whining)
+- Vibrations beyond normal
+- Power loss
+- Error codes related to motor
+- Overheating issues
+- Reduced performance
+
+REPAIR PRIORITY:
+1. Diagnosis at authorized center
+2. Software checks first
+3. Mechanical inspection
+4. Component replacement if needed
+5. Full motor replacement (last resort)
+
+============================================================
+SERVICE NETWORK
+============================================================
+
+AUTHORIZED SERVICE CENTERS (13+ locations):
+
+KATHMANDU VALLEY:
+1. Spark Autocare, Guheshwori
+2. BYD Service Center, Naxal
+3. BYD Service Center, Narayanchaur
+4. [Other locations in valley]
+
+POKHARA:
+5. BYD Service Center, Pokhara
+
+OTHER MAJOR CITIES:
+6. Chitwan
+7. Butwal
+8. Lumbini
+9. Nepalgunj
+10. Hetauda
+11. Dharan
+12. Biratnagar
+13. [Expanding network]
+
+MOBILE SERVICE:
+- Available in Kathmandu for minor repairs
+- Scheduled appointments
+- Basic diagnostics and software updates
+
+ROADSIDE ASSISTANCE:
+- 24/7 helpline (number provided in manual)
+- Towing to nearest service center (covered)
+- Battery charging assistance
+- Flat tire assistance
+- Basic troubleshooting
+
+============================================================
+MAINTENANCE SCHEDULE
+============================================================
+
+REGULAR SERVICE INTERVALS:
+Every 10,000 km OR 12 months (whichever first)
+
+SERVICE INCLUDES:
+✓ Multi-point vehicle inspection
+✓ Software updates
+✓ Battery health check
+✓ Motor diagnostics
+✓ Brake system inspection
+✓ Suspension check
+✓ Tire rotation and pressure check
+✓ HVAC system check
+✓ Fluid level checks and top-ups
+✓ Filter replacements (if due)
+✓ Safety system checks
+✓ Charging system verification
+
+SERVICE COSTS:
+- Basic service: Rs. 5,000-10,000
+- Major service (every 20,000 km): Rs. 15,000-25,000
+- Much lower than petrol/diesel vehicles
+- First service often free (check at purchase)
+
+============================================================
+WARRANTY REGISTRATION
+============================================================
+
+AUTOMATIC REGISTRATION:
+- Warranty registered at vehicle purchase
+- No separate registration needed
+- Details recorded:
+  * VIN number
+  * Purchase date
+  * Owner details
+  * Dealer information
+
+OWNER RESPONSIBILITIES:
+✓ Keep purchase documents safe
+✓ Maintain service booklet
+✓ Update contact details with Cimex if changed
+✓ Keep warranty card in vehicle
+✓ Register online portal account (if available)
+
+PROOF OF WARRANTY:
+- Original purchase invoice
+- Warranty card
+- Service booklet
+- Registration certificate
+
+============================================================
+EXTENDED WARRANTY OPTIONS
+============================================================
+
+Currently, BYD offers industry-leading standard warranty.
+
+POSSIBLE FUTURE OPTIONS:
+- Extended coverage beyond 10 years
+- Enhanced roadside assistance packages
+- Tire and wheel protection
+- Paint and interior protection plans
+- Wear-item coverage packages
+
+Contact Cimex for:
+- Current extended warranty offerings
+- Custom fleet warranty packages
+- Commercial vehicle warranty options
+
+============================================================
+SPECIAL WARRANTY PROGRAMS
+============================================================
+
+1. CORPORATE FLEET WARRANTY:
+Special terms for bulk purchases (10+ vehicles)
+- Enhanced coverage options
+- Dedicated service support
+- Priority service scheduling
+- Fleet management support
+
+2. TAXI/COMMERCIAL WARRANTY:
+Modified terms for approved commercial use
+- Different service intervals
+- Usage-based coverage
+- Higher mileage allowances
+- Requires approval at purchase
+
+3. LEASE/RENTAL WARRANTY:
+For approved lease programs
+- Coverage follows vehicle
+- Maintenance tracking
+- Multiple driver provisions
+
+============================================================
+WARRANTY VS. INSURANCE
+============================================================
+
+IMPORTANT DISTINCTION:
+
+WARRANTY COVERS:
+- Manufacturing defects
+- Premature component failures
+- System malfunctions
+
+INSURANCE COVERS:
+- Accidents and collisions
+- Theft
+- Fire (non-mechanical)
+- Third-party liability
+- Natural disasters
+
+BOTH REQUIRED:
+- Warranty for reliability
+- Insurance for unforeseen events
+- Comprehensive protection
+
+TIP: Some insurers offer EV-specific coverage:
+- Battery damage from accidents
+- Charging station damage
+- Increased coverage for battery value
+
+============================================================
+CUSTOMER SUPPORT
+============================================================
+
+WARRANTY QUERIES:
+- Contact Cimex customer service
+- Visit nearest showroom
+- Call 24/7 helpline (in manual)
+- Email support (check website)
+
+ONLINE RESOURCES:
+- www.cimex.com.np
+- Owner portal (if available)
+- Service booking online
+- FAQ section
+- Download manuals
+
+EMERGENCY SUPPORT:
+- 24/7 roadside assistance
+- Towing service (covered under warranty)
+- Technical helpline
+- Service center locator
+
+============================================================
+FREQUENTLY ASKED QUESTIONS
+============================================================
+
+Q: What if I move abroad with my BYD?
+A: Warranty valid only in Nepal through Cimex. Check BYD global service for other countries.
+
+Q: Can I service at non-BYD center for oil changes?
+A: For EVs, minimal fluid changes. But must use authorized centers to maintain warranty.
+
+Q: What if service center far from my location?
+A: Mobile service available in some areas. Towing covered if breakdown occurs.
+
+Q: Does warranty cover battery if I fast charge frequently?
+A: Yes, if used within specifications. Fast charging within limits is normal use.
+
+Q: If I sell my BYD, does warranty transfer?
+A: Yes! Transferable to new owner. Enhances resale value significantly.
+
+Q: What if part not available in Nepal?
+A: Cimex orders from BYD. May take time but covered under warranty if in warranty period.
+
+Q: Does warranty cover accidents?
+A: No. Accident damage covered by insurance, not warranty.
+
+Q: Can I extend warranty after 10 years?
+A: Currently no options. But major components already covered 10 years. Check with Cimex for future programs.
+
+Q: What happens if I miss a service?
+A: May affect warranty validity. Keep service schedule current. If missed, contact service center for advice.
+
+Q: Warranty on used/imported BYD?
+A: Only vehicles purchased through Cimex have warranty. Private imports not covered.
+
+============================================================
+CONCLUSION
+============================================================
+
+BYD's industry-leading 10-year/200,000 km warranty on battery and motor represents one of the most comprehensive coverages in the automotive industry globally, not just in Nepal. This extended warranty demonstrates BYD's confidence in their Blade Battery technology and electric drivetrains. Combined with transferable coverage, extensive service network, and comprehensive component warranties, BYD provides exceptional peace of mind for EV ownership in Nepal. The warranty significantly reduces total cost of ownership and enhances resale value, making BYD vehicles excellent long-term investments.
+
+Last Updated: November 2025
+Source: Cimex Inc. Official Warranty Documentation
+
+DISCLAIMER: This document summarizes warranty terms. Refer to official warranty booklet provided with vehicle for complete terms and conditions. Cimex Inc. reserves the right to modify warranty terms for future vehicles. Always confirm current warranty details at time of purchase.
+
+============================================================

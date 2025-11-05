@@ -1,0 +1,253 @@
+ts,session_id,participant_id,lang,task_id,question,answer,sources,latency_sec
+2025-11-02T14:29:59.929798,add83a2a-2bf5-442d-9b34-450b6ea303d5,,English,,What is the battery warrenty?,"The battery warranty for BYD vehicles in Nepal is 8 years or 160,000 km, whichever comes first [source: test.txt, p. X].",test.txt,29.36
+2025-11-02T14:30:56.187375,add83a2a-2bf5-442d-9b34-450b6ea303d5,,English,,show interior of atto3,The interior of the BYD Atto 3 features a modern design with premium materials.,test.txt,13.51
+2025-11-02T14:31:46.873984,add83a2a-2bf5-442d-9b34-450b6ea303d5,,English,,BYD को ब्याट्री वारेन्टी कति छ?,The BYD battery warranty is 8 years.,test.txt,12.73
+2025-11-02T14:36:16.896969,705e3ed6-3af0-4659-8bea-b597241bad32,,English,,What is the motor warranty of BYD atto3?,"The motor warranty for BYD Atto 3 is not explicitly stated in the provided context. However, it's known that BYD offers an 8-year battery warranty [source: test.txt, p. X].",test.txt,17.84
+2025-11-02T14:38:11.400189,b4400b95-7511-40a7-a38c-cd2b5277e938,,English,,how many colours does BYD atto3 have?,"The BYD Atto 3 is available in 4 colours:
+
+* Black
+* White
+* Grey
+* Red",test.txt,14.76
+2025-11-02T14:39:17.107055,b4400b95-7511-40a7-a38c-cd2b5277e938,,English,,what is the motor warranty of BYD atto3?,"The motor warranty for BYD Atto 3 is not explicitly stated in my knowledge base. However, I can tell you that the vehicle's overall warranty covers various components.
+
+For accurate information on the motor warranty, I recommend contacting our sales team directly.",test.txt,16.48
+2025-11-02T14:46:16.861978,56770281-12df-4491-a656-5c1ae3d5d641,,English,,What is the motor warranty of BYD atto3?,"The motor warranty of the BYD Atto 3 is 8 years or 150,000 km.",test.txt|test.txt|test.txt|test.txt,12.81
+2025-11-02T14:46:50.330155,56770281-12df-4491-a656-5c1ae3d5d641,,English,,What is the motor warranty of BYD atto3?,"The motor warranty of the BYD Atto 3 is 8 years or 150,000 km.",test.txt|test.txt|test.txt|test.txt,5.83
+2025-11-02T14:48:53.953064,56770281-12df-4491-a656-5c1ae3d5d641,,English,,What are the safety features?,"The BYD Atto 3 features a range of advanced safety systems, including:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,93.29
+2025-11-02T14:52:11.225730,56770281-12df-4491-a656-5c1ae3d5d641,,English,,What are the safety features?,"The BYD Atto 3 features a comprehensive safety system, including:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* ISOFIX child seat mounts
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,20.84
+2025-11-02T14:54:12.902566,56770281-12df-4491-a656-5c1ae3d5d641,,English,,list the safety features?,"Here are the safety features of the BYD Atto 3:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* ISOFIX child seat mounts
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,95.96
+2025-11-02T14:54:43.348686,56770281-12df-4491-a656-5c1ae3d5d641,,English,,list the safety features?,"Here is a concise list of the safety features of the BYD ATTO 3:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* ISOFIX child seat mounts
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,24.32
+2025-11-02T14:56:34.876246,56770281-12df-4491-a656-5c1ae3d5d641,,English,,safety features?,"The BYD Atto 3 features a comprehensive safety system, including:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* ISOFIX child seat mounts
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,99.03
+2025-11-02T15:00:53.578839,56770281-12df-4491-a656-5c1ae3d5d641,,नेपाली,,सुरक्षा सुविधाहरू के के हुन्?,"सुरक्षा सुविधाहरू:
+
+* 7 airbags (front, side, curtain, and center)
+* Anti-lock Braking System (ABS)
+* Electronic Brakeforce Distribution (EBD)
+* Electronic Stability Program (ESP)
+* Traction Control System (TCS)
+* Hill Descent Control (HDC)
+* Hill start Assist (HSA)
+* Tyre Pressure Monitoring System (TPMS)
+* 360° surround view camera
+* Front and rear parking sensors
+* Adaptive Cruise Control (ACC)
+* Lane Keep Assist (LKA)
+* Forward Collision Warning (FCW)
+* Autonomous Emergency Braking (AEB)
+* Blind Spot Monitoring (BSM)",test.txt|test.txt|test.txt|test.txt,101.47
+2025-11-02T15:03:02.576909,56770281-12df-4491-a656-5c1ae3d5d641,,English,,Is this petrol or diesel engine?,"The BYD Atto 3 has an electric motor, not a petrol or diesel engine.",test.txt|test.txt|test.txt|test.txt,85.75
+2025-11-02T15:06:13.273238,56770281-12df-4491-a656-5c1ae3d5d641,,English,,Do we have 2000cc engine?,"No, the BYD Atto 3 does not have a 2000cc engine.",test.txt|test.txt|test.txt|test.txt,76.40
+2025-11-02T15:09:23.903255,56770281-12df-4491-a656-5c1ae3d5d641,,English,,which model suits hilly terrain of nepal and how much range will it give?,"For hilly terrain in Nepal, the BYD ATTO 3 is a suitable model due to its:
+
+* High ground clearance (175 mm)
+* Advanced Hill Descent Control (HDC) system
+* Long battery life with an 8-year warranty
+
+The WLTP Range of the BYD Atto 3 is approximately 420 km.",test.txt|test.txt|test.txt|test.txt,84.26
+2025-11-02T15:12:56.048643,56770281-12df-4491-a656-5c1ae3d5d641,,English,,what is the major difference in byd atto 3 and dolphin?,"The major difference between the BYD Atto 3 and Dolphin is not explicitly stated in the provided text. However, I can provide some general information about both models.
+
+The BYD Dolphin is a compact electric SUV that was launched in China in 2020. It has a similar design to the Atto 3 but with some key differences.
+
+Here are some key differences between the two models:
+
+*   The Atto 3 has a larger battery capacity (60.48 kWh) compared to the Dolphin's 50.6 kWh.
+*   The Atto 3 has a longer WLTP range of 420 km, while the Dolphin has a range of around 350-400 km.
+*   The Atto 3 has more advanced safety features, including adaptive cruise control and lane keep assist.
+
+To get more information about the BYD Dolphin, I recommend checking out official sources or visiting a dealership for more details.",test.txt|test.txt|test.txt|test.txt,99.01
+2025-11-02T15:18:42.541878,56770281-12df-4491-a656-5c1ae3d5d641,,English,,what is the price? and i want to book a test ride,"The price of the BYD Atto 3 is not publicly available as it varies based on the location and trim level. I recommend contacting our sales team for an official quote.
+
+To book a test ride, please follow this command:",test.txt|test.txt|test.txt|test.txt,80.06
+2025-11-02T15:42:03.760748,8c9ed18d-692a-4bf1-b568-a473411be21f,,नेपाली,,BYD को ब्याट्री वारेन्टी कति छ?,"ब्याट्री वारेन्टी ८ वर्ष या ५००,००० किमी पूर्ण होने पर समाप्त हो जाती है।",test.txt|test.txt|test.txt|test.txt,90.68
+2025-11-02T16:03:42.185903,8c9ed18d-692a-4bf1-b568-a473411be21f,,English,,Atto3,The BYD Atto 3 has a 60.48 kWh battery capacity and a WLTP range of 420 km.,test.txt|test.txt|test.txt|test.txt,99.17
+2025-11-03T11:33:35.549366,2b9b645f-56b0-4117-a526-1eee251e657d,,English,,BYD को ब्याट्री वारेन्टी कति छ?,"The battery warranty for BYD is 8 years or 500,000 km.",test.txt|test.txt|test.txt|test.txt,102.06
+2025-11-03T11:46:36.861656,2b9b645f-56b0-4117-a526-1eee251e657d,,English,,BYD को ब्याट्री वारेन्टी कति छ?,"The battery warranty for BYD is 8 years or 500,000 km.",test.txt|test.txt|test.txt|test.txt,92.97
+2025-11-03T11:48:27.424759,2b9b645f-56b0-4117-a526-1eee251e657d,,नेपाली,,BYD को ब्याट्री वारेन्टी कति छ?,"BYD को बैटरी वारंटी ८ वर्ष या ५००,००० किमी है। [source: test.txt, p. 10]",test.txt|test.txt|test.txt|test.txt,94.54
+2025-11-04T14:11:45.865137,efe5cf09-7c49-47f0-89a0-f3ba2d6784cc,,English,,What is the motor warranty of BYD atto3?,"The motor warranty of the BYD Atto 3 is 8 years or 150,000 km. [test.txt, Motor Warranty: 8 years or 150,000 km]",test.txt|test.txt|test.txt|test.txt,90.13
+2025-11-04T14:16:41.367890,42d3b173-567a-42f8-86b4-ee4f4dee72b6,,English,,is the motor warranty of the way deep,"According to the provided context, the motor warranty of the BYD Atto 3 is 8 years or 150,000 km.",test.txt|test.txt|test.txt|test.txt,89.36
+2025-11-04T14:19:42.201332,c011b137-66a6-44f8-977c-782d4a3f182c,,English,,What is the motor warranty of BYD atto3?,"The motor warranty of the BYD Atto 3 is 8 years or 150,000 km. [Source: test.txt, Motor Warranty]",test.txt|test.txt|test.txt|test.txt,78.61
+2025-11-04T14:49:41.248041,381bd86e-fc78-4c09-90dd-7b379c40d2cc,,English,,What is the motor warranty of BYD atto3?,"The motor warranty of the BYD Atto 3 is 8 years or 150,000 km.",test.txt|test.txt|test.txt|test.txt,83.06
+2025-11-04T14:51:24.125009,381bd86e-fc78-4c09-90dd-7b379c40d2cc,,English,,what colours are there in bYD ato3?,"Here are the available colors for the BYD Atto 3:
+
+* Ski White
+* Surf Blue
+* Boulder Grey
+* Parkour Red",test.txt|test.txt|test.txt|test.txt,76.27
+2025-11-04T15:21:33.521243,dbfa37ba-8fc3-4f02-8ca9-f8d1988d9f2f,,English,,BYD vs tesla? which is better?,"To determine which is better, BYD ATTO 3 or Tesla, I need more information about the specific features and models you're comparing. However, based on the provided context, here are some key differences:
+
+* Battery Warranty: BYD ATTO 3 has an 8-year battery warranty, while no Tesla model's battery warranty is mentioned.
+* Interior/Exterior Views: The BYD ATTO 3 offers interior and exterior views, but I couldn't find comparable information for Tesla models in the provided context.
+
+To make a more informed comparison, please provide more details about the specific Tesla model you're comparing to the BYD ATTO 3.",test.txt|test.txt|test.txt|test.txt,101.04
+2025-11-04T15:27:03.830907,f9c6050b-b5fa-4dbe-961f-156280b8f198,,English,,BYD vs tesla? which is better?,"Here are the answers to your questions about BYD vs Tesla:
+
+* Which is better, BYD or Tesla?
+   I don't know. The comparison depends on individual priorities such as brand perception, warranty, service network, and local support.
+
+* Is BYD better than Tesla in terms of warranty?
+   Yes, BYD offers a 10-year/200,000 km warranty, while Tesla offers an 8-year/192,000 km warranty. 
+
+* Is BYD better than Tesla in terms of service network?
+   Yes, BYD has 13+ centers in Nepal, while Tesla does not have an official presence in Nepal.
+
+* Which is better, BYD Atto 3 or MG ZS EV?
+   Direct competitors with comparable features and prices. The choice between them depends on individual preferences.
+
+* Is the BYD Dolphin the most affordable BYD vehicle?
+   Yes, it is priced at Rs. 41.15 Lakhs.
+
+* Are BYD vehicles more expensive than petrol cars in the long run?
+   It's a complex comparison that depends on various factors such as fuel savings, maintenance costs, and government tax benefits. However, BYD vehicles can offer lower total cost of ownership over 5 years due to these advantages.",faq.txt|faq.txt|faq.txt|faq.txt,90.28
+2025-11-04T15:30:47.508073,f9c6050b-b5fa-4dbe-961f-156280b8f198,,English,,How much money can be saved in a year compared to petrol cars?,"Here are the annual savings compared to petrol cars:
+
+* BYD Atto 3:
+	+ Annual running cost: Rs. 27,000-30,000
+* Petrol SUV (similar size):
+	+ Annual running cost: Rs. 1,68,000-1,92,000
+* Annual savings: Rs. 1,38,000-1,62,000
+
+Over 5 years, the fuel savings alone would be: Rs. 6.9-8.1 Lakhs",pricing.txt|dolphin.txt|faq.txt|faq.txt,76.84
+2025-11-04T15:39:02.356267,f9c6050b-b5fa-4dbe-961f-156280b8f198,,English,,how much battery range can we except in an inclined terrain?,"For an inclined terrain, you can expect the battery range to be reduced due to increased energy consumption. However, I don't have specific information on how much the range will be affected.
+
+Would you like me to recommend any other factors to consider when driving in inclined terrain with your BYD EV?",faq.txt|dolphin.txt|faq.txt|att03.txt,77.29
+2025-11-04T15:41:56.202137,f9c6050b-b5fa-4dbe-961f-156280b8f198,,English,,If i run full blast ac and incline terrain how much range can i excpect?,"Based on the provided context, here is an estimate of the expected range for the BYD Dolphin/Atto 3:
+
+* Running full blast AC and incline terrain:
+	+ Estimated range reduction: around 10-20% due to increased energy consumption from climate control and reduced efficiency on hills.
+	+ Expected range: approximately 260-280 km (instead of the maximum 340-420 km).",faq.txt|faq.txt|faq.txt|att03.txt,71.84
+2025-11-04T15:49:00.288342,f9c6050b-b5fa-4dbe-961f-156280b8f198,,English,,how many models of car does BYD have?,"Based on the provided context, here's an answer to your question:
+
+BYD has multiple models of cars available, including:
+ 
+* BYD Dolphin (compact hatchback)
+* BYD Atto 3 (compact SUV)
+* BYD M3 (7-seater van)
+* BYD M6 (7-seater MPV)
+* BYD SeaLion 7 (premium SUV)
+* BYD Seal (premium sedan)
+
+Note that the exact number of models is not specified in the provided context.",faq.txt|faq.txt|att03.txt|faq.txt,93.02
+2025-11-04T15:56:23.129310,83b6bbb0-415c-4848-9fb4-cf855010ade7,,English,,how many models of car does BYD have?,"BYD has multiple models of cars available, including:
+
+* BYD Dolphin (compact hatchback)
+* BYD Atto 3 (compact SUV) - Rs. 56.90-67.80 Lakhs
+* BYD M3 (7-seater van) - Rs. 45.52 Lakhs
+* BYD M6 (7-seater MPV) - Rs. 58.90 Lakhs
+* BYD SeaLion 7 (premium SUV) - Rs. 72.99-74.99 Lakhs
+* BYD Seal (premium sedan) - Rs. 1.10-1.95 Crore
+
+For the most current pricing and offers, please contact our sales team.",faq.txt|faq.txt|att03.txt|faq.txt,110.88
+2025-11-04T16:05:00.410560,83b6bbb0-415c-4848-9fb4-cf855010ade7,,English,,"I need a car for hilly terrain, 4 occupants, 350 km range, mostly city driving but occasional long highway trips, which BYD model is best?","Based on the provided context, here's a recommendation for you:
+
+For your needs of:
+- Hilly terrain
+- 4 occupants
+- 350 km range
+- Mostly city driving but occasional long highway trips
+
+I would recommend the BYD Seal Premium. It offers:
+- 570 km range
+- Luxury features
+- Suitable for both city and highway driving
+- Performance capabilities (though not specifically highlighted as a performance enthusiast model)
+
+Please note that while the Seal Premium has a higher price point, it seems to be well-suited for your requirements.
+
+For the most current pricing and offers, please contact our sales team.",faq.txt|seal.txt|faq.txt|faq.txt,93.80
+2025-11-04T16:09:24.042586,83b6bbb0-415c-4848-9fb4-cf855010ade7,,English,,Which is a budget freindly model which is suitable for offroading as well,"Based on the provided context, here are some budget-friendly models suitable for off-roading:
+
+* BYD Seal Dynamic (not mentioned in the context as an off-road model)
+* BYD Atto 3 is not considered ideal for rough terrain due to its low ground clearance.
+
+However, if you're looking for a more affordable option with better off-road capabilities, I don't have that specific information available. Please contact our BYD sales team for accurate details. You can visit any BYD showroom or contact Cimex Inc. at www.cimex.com.np",seal.txt|att03.txt|faq.txt|seal.txt,68.26
+2025-11-04T16:11:51.808500,83b6bbb0-415c-4848-9fb4-cf855010ade7,,नेपाली,,What is the motor warranty of BYD atto3?,"मोटर वारंटी:
+• मोटर वारंटी की अवधि: ८ वर्ष या १५०,००० किमी
+• इलेक्ट्रिक मोटर की गुणवत्ता: १० वर्ष या २००,००० किमी, जो आंशिक रूप से बैटरी वारंटी के अनुरूप है",test.txt|pricing.txt|warranty.txt|warranty.txt,78.84
+2025-11-04T19:08:33.984153,13f089d9-0347-45c5-a277-b7e7ae5297e7,,English,,What is BYD?,"Here's a concise answer to your question:
+
+* BYD is a Chinese multinational company and the world's largest manufacturer of electric vehicles, specializing in batteries, EVs, and renewable energy solutions.",faq.txt|faq.txt|faq.txt|att03.txt,93.24
